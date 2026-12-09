@@ -46,8 +46,31 @@ nav,
   flex-wrap: wrap;
 }
 .brand {
-  font: bold 1.45rem Georgia;
-  text-decoration: none;
+  position: relative;
+  width: 7rem;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 0.4rem;
+}
+.brand img {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 282.4%;
+  height: auto;
+}
+.footer-motif {
+  position: relative;
+  flex-basis: 100%;
+  max-width: 42rem;
+  margin-inline-start: auto;
+  aspect-ratio: 833 / 238;
+  overflow: hidden;
+}
+.footer-motif img {
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: auto;
 }
 .hero,
 .split {
@@ -243,10 +266,14 @@ section {
   background: #eaf0e0;
   border-radius: 0.35rem;
 }
-.house-gallery {
+.house-gallery-heading {
+  margin: 2rem 0 1rem;
+}
+.house-gallery,
+.town-gallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
+  gap: 1rem;
 }
 .house-gallery figure {
   margin: 0;
@@ -256,16 +283,24 @@ section {
   font-size: 0.95rem;
   font-weight: 650;
 }
-.house-gallery .photo {
-  object-fit: contain;
+.house-gallery .photo,
+.town-gallery img,
+#historische-fotos .archive-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
 }
 @media (max-width: 750px) {
-  .house-gallery {
+  .house-gallery,
+  .town-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 430px) {
-  .house-gallery {
+  .house-gallery,
+  .town-gallery {
     grid-template-columns: 1fr;
   }
 }
@@ -377,11 +412,6 @@ section {
   }
 }
 
-.town-gallery {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-}
 .town-gallery figure,
 #ortsfoto figure {
   margin: 0;
@@ -400,11 +430,6 @@ section {
   outline-offset: 4px;
 }
 .town-gallery img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 2/3;
-  object-fit: cover;
   border-radius: inherit;
 }
 .town-gallery figcaption,
@@ -453,12 +478,17 @@ section {
   object-fit: contain;
   border-radius: var(--image-radius);
 }
-@media (max-width: 680px) {
-  .town-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+.event-photos {
+  display: grid;
+  gap: 1rem;
 }
-
+.event-photos figure {
+  margin: 0;
+}
+.event-photos figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
 .post-motif {
   display: block;
   width: 100%;
@@ -480,6 +510,16 @@ section {
   }
 }
 
+.info-poster {
+  max-width: 28rem;
+  margin: 0 0 1.5rem;
+}
+.info-poster a {
+  display: block;
+}
+.arrival-poster {
+  margin-top: 1.25rem;
+}
 .archive-photos {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -489,7 +529,8 @@ section {
 .archive-photos figure {
   margin: 0;
 }
-.archive-photos figcaption {
+.archive-photos figcaption,
+.info-poster figcaption {
   padding-top: 0.5rem;
   font-size: 0.95rem;
 }

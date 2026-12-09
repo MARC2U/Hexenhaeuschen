@@ -6,7 +6,12 @@ export default function Home() {
     <>
       <header>
         <a className="brand" href="#start">
-          Hexenhäuschen
+          <img
+            src="/bilder/marke-haus.jpg"
+            width="1299"
+            height="653"
+            alt="Hexenhäuschen – zum Seitenanfang"
+          />
         </a>
         <nav aria-label="Hauptnavigation">
           <a href="#haus">Das Haus</a>
@@ -62,7 +67,7 @@ export default function Home() {
               Unten erwarten euch das Wohnzimmer und das Kaminzimmer. Oben
               liegen das Schlafzimmer und ein kleines Duschbad. Das Bett misst
               140 × 200 cm. Eine klassische Küche gibt es nicht. Geschirr,
-              Gläser, Besteck, Wasserkocher, Kaffeemaschine und ein
+              Gläser, Besteck, Wasserkocher, Nespresso-Maschine und ein
               Minikühlschrank stehen euch zur Verfügung. Cafés, eine Bäckerei
               und Restaurants findet ihr gleich um die Ecke.
             </p>
@@ -86,6 +91,7 @@ export default function Home() {
         </section>
         <section id="hausfotos" aria-labelledby="hausfotos-titel">
           <h2 id="hausfotos-titel">Ein Rundgang in Bildern</h2>
+          <h3 className="house-gallery-heading">Außenansichten</h3>
           <div className="house-gallery">
             <figure>
               <img
@@ -100,6 +106,69 @@ export default function Home() {
             <figure>
               <img
                 className="photo"
+                src="/bilder/aussenansicht-fruehlingsblueten.jpg"
+                width="1080"
+                height="1440"
+                alt="Rosa Blüten im Vordergrund, dahinter die Fachwerkfassade mit blauen Fensterläden"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Fachwerk hinter Frühlingsblüten</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/aussenansicht-seitengiebel.jpg"
+                width="1080"
+                height="1440"
+                alt="Seitengiebel und blaue Fensterläden neben einem rosa blühenden Baum"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Seitengiebel im Frühling</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/aussenansicht-eckfassade.jpg"
+                width="1200"
+                height="1200"
+                alt="Fachwerkgiebel mit blauen Fensterläden und der Inschrift von 1686 am Eckpfosten"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Giebel und Eckpfosten</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/aussenansicht-hauseingang.jpg"
+                width="1200"
+                height="1200"
+                alt="Blick von oben auf die grüne Haustür, blaue Fensterläden und das rote Ziegeldach"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Hauseingang von oben</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/aussenansicht-playmobil.jpg"
+                width="1440"
+                height="960"
+                alt="Fachwerkfassade mit blauen Fensterläden und drei Playmobil-Figuren vor dem Haus"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Das Hexenhäuschen mit Playmobil-Figuren</figcaption>
+            </figure>
+          </div>
+          <h3 className="house-gallery-heading" id="kaminzimmerfotos">Kaminzimmer</h3>
+          <div className="house-gallery">
+            <figure>
+              <img
+                className="photo"
                 loading="lazy"
                 decoding="async"
                 src="https://a0.muscache.com/im/pictures/hosting/Hosting-32150605/original/3fbf7597-aa02-4d98-ac48-ecd37f5d300b.jpeg?im_w=720"
@@ -110,12 +179,282 @@ export default function Home() {
             <figure>
               <img
                 className="photo"
+                src="/bilder/kaminzimmer-holzofen.jpg"
+                width="1080"
+                height="1440"
+                alt="Holzofen mit roten Sitzwürfeln unter dunklen Deckenbalken"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Sitzecke am Holzofen</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/kaminzimmer-regal.jpg"
+                width="1080"
+                height="1440"
+                alt="Wandregal mit GEO-Heften und Fachwerkmodellen neben einer Blumenvase"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Zeitschriften und Fachwerkmodelle</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/kaminzimmer-fensterplatz.jpg"
+                width="1080"
+                height="1440"
+                alt="Rote Sitzwürfel mit einer Zeitschrift vor den Sprossenfenstern"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Sitzecke am Fenster</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/kaminzimmer-sonnenlicht.jpg"
+                width="1440"
+                height="1080"
+                alt="Sonnenlicht auf roten Sitzwürfeln und Terrakottafliesen"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Sonnenlicht im Kaminzimmer</figcaption>
+            </figure>
+          </div>
+          <h3 className="house-gallery-heading" id="wohnzimmerfotos">Wohnzimmer</h3>
+          <div className="house-gallery">
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-uebersicht.jpg"
+                width="1080"
+                height="1440"
+                alt="Wohnzimmer mit Holzbalken, Glastisch, Fernseher und rotem Sitzsack"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Wohnzimmer mit Fensterplatz</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-sofa.jpg"
+                width="1080"
+                height="1440"
+                alt="Helles Sofa mit grauen Kissen und Lichterkette"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Sofa und Lichterkette</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-fensterplatz.jpg"
+                width="1080"
+                height="1440"
+                alt="Glastisch mit Stühlen und Fernseher neben dem Fenster"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Glastisch am Fenster</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-fernseher.jpg"
+                width="1080"
+                height="1440"
+                alt="Fernseher mit einem sonnigen Birkenwald auf dem Bildschirm"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Fernseher im Wohnzimmer</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
                 loading="lazy"
                 decoding="async"
                 src="https://a0.muscache.com/im/pictures/hosting/Hosting-32150605/original/2f4df38c-16e1-4f26-b439-ab4cf9a42557.jpeg?im_w=720"
                 alt="Blick vom Wohnzimmer ins Kaminzimmer"
               />
-              <figcaption>Wohn- und Kaminzimmer</figcaption>
+              <figcaption>Wohnzimmer · Blick ins Kaminzimmer</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-sofa-und-fenster.jpg"
+                width="1440"
+                height="960"
+                alt="Wohnzimmer mit Sofa, Regal und Fenstern"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Wohnzimmer mit Sofa, Regal und Fenstern</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-blumen.jpg"
+                width="1080"
+                height="1440"
+                alt="Blumen vor dem Glasregal"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Blumen vor dem Glasregal</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-sofa-mit-beistelltisch.jpg"
+                width="1440"
+                height="1080"
+                alt="Graues Sofa mit Beistelltisch und Lavalampe"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Graues Sofa mit Beistelltisch und Lavalampe</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-schreibmaschine.jpg"
+                width="1080"
+                height="1440"
+                alt="Kaffeeecke mit alter Adler-Schreibmaschine"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Kaffeeecke mit alter Adler-Schreibmaschine</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-streaming.jpg"
+                width="1080"
+                height="1440"
+                alt="Fernseher mit Streaming-Menü und Fernbedienungen"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Fernseher mit Streaming-Menü und Fernbedienungen</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-sitzwuerfel.jpg"
+                width="1152"
+                height="1440"
+                alt="Rote Sitzwürfel auf dem Dielenboden"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Rote Sitzwürfel auf dem Dielenboden</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-sitzsack.jpg"
+                width="720"
+                height="960"
+                alt="Roter Sitzsack am Fenster"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Roter Sitzsack am Fenster</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-glasregal.jpg"
+                width="1080"
+                height="1440"
+                alt="Glasregal mit Bembel und Dekoration"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Glasregal mit Bembel und Dekoration</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-lavalampe.jpg"
+                width="1440"
+                height="1080"
+                alt="Lavalampe und dekorative Flaschen neben dem Sofa"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Lavalampe und dekorative Flaschen neben dem Sofa</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-burg-flyer.jpg"
+                width="1080"
+                height="1440"
+                alt="Flyer mit Burgmotiv auf dem Glastisch"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Flyer mit Burgmotiv auf dem Glastisch</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-sofa-und-glasregal.jpg"
+                width="1080"
+                height="1440"
+                alt="Graues Sofa neben dem Glasregal"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Graues Sofa neben dem Glasregal</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/wohnzimmer-sitzsack-fensterplatz.jpg"
+                width="1080"
+                height="1440"
+                alt="Roter Sitzsack vor den Wohnzimmerfenstern"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Roter Sitzsack vor den Wohnzimmerfenstern</figcaption>
+            </figure>
+          </div>
+          <h3 className="house-gallery-heading">Flur</h3>
+          <div className="house-gallery">
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/flur-holztreppe.jpg"
+                width="1080"
+                height="1440"
+                alt="Dunkle Holztreppe mit rot-gelber Fahne am Geländer"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Holztreppe mit Fahne</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/flur-fenster.jpg"
+                width="1080"
+                height="1440"
+                alt="Flur mit Sprossenfenster und Glasregal mit Bildern und Pflanzen"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Flur mit Fenster und Glasregal</figcaption>
             </figure>
             <figure>
               <img
@@ -127,6 +466,9 @@ export default function Home() {
               />
               <figcaption>Treppe ins Obergeschoss</figcaption>
             </figure>
+          </div>
+          <h3 className="house-gallery-heading" id="schlafzimmerfotos">Schlafzimmer</h3>
+          <div className="house-gallery">
             <figure>
               <img
                 className="photo"
@@ -140,12 +482,171 @@ export default function Home() {
             <figure>
               <img
                 className="photo"
+                src="/bilder/schlafzimmer-uebersicht.jpg"
+                width="1440"
+                height="960"
+                alt="Schlafzimmer mit Doppelbett, Glastisch und Sprossenfenstern"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Schlafzimmer im Überblick</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/schlafzimmer-glastisch.jpg"
+                width="1440"
+                height="959"
+                alt="Blick vom Glasarbeitstisch zum Bett mit weißer Tagesdecke"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Blick vom Glastisch zum Bett</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/schlafzimmer-bett-und-spiegel.jpg"
+                width="1440"
+                height="959"
+                alt="Doppelbett und Spiegel auf einer Holzstaffelei neben dem Fenster"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Bett und Spiegel</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/schlafzimmer-arbeitsplatz.jpg"
+                width="1440"
+                height="960"
+                alt="Blick vom Bett auf den gläsernen Schreibtisch und die Sprossenfenster"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Arbeitsplatz am Fenster</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/schlafzimmer-tuer.jpg"
+                width="1080"
+                height="1440"
+                alt="Angelehnte weiße Schlafzimmertür mit dunkler Klinke und altem Schlüssel"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Die Schlafzimmertür</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/schlafzimmer-fensterfigur.jpg"
+                width="1080"
+                height="1440"
+                alt="Weiße Holzfigur mit rotem Herz auf der Fensterbank"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Holzfigur am Fenster</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/schlafzimmer-fachwerkblick.jpg"
+                width="1080"
+                height="1440"
+                alt="Zwei Blumen am Schlafzimmerfenster mit Blick auf die Fachwerkhäuser"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Fachwerkblick vom Schlafzimmer</figcaption>
+            </figure>
+          </div>
+          <h3 className="house-gallery-heading" id="badfotos">Bad</h3>
+          <div className="house-gallery">
+            <figure>
+              <img
+                className="photo"
                 loading="lazy"
                 decoding="async"
                 src="https://cf.bstatic.com/xdata/images/hotel/max500/196230570.jpg?k=272abed8737002f5439d38d502dc3aa19a9d718febd5921e9943de1673d707ab&amp;o="
                 alt="Waschbecken, Toilette und Fenster im Bad"
               />
               <figcaption>Bad</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/bad-tageslicht.jpg"
+                width="1080"
+                height="1440"
+                alt="Waschbecken und Spiegel neben dem Badfenster, mit Toilette und roten Bodenfliesen"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Bad bei Tageslicht</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/bad-waschbecken.jpg"
+                width="1080"
+                height="1440"
+                alt="Waschbecken und Holzspiegel vor gemusterten Fliesen"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Waschbecken und Holzspiegel vor gemusterten Fliesen</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/bad-dusche.jpg"
+                width="1080"
+                height="1440"
+                alt="Dusche mit blau-weißen Fliesen und weißem Vorhang"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Dusche mit blau-weißen Fliesen und weißem Vorhang</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/bad-fensterblick.jpg"
+                width="1080"
+                height="1440"
+                alt="Blick durch das Fenster auf das Fachwerk gegenüber"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Blick durch das Fenster auf das Fachwerk gegenüber</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/bad-fliesen.jpg"
+                width="1080"
+                height="1440"
+                alt="Blau-weißes Fliesenmuster im Bad"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Blau-weißes Fliesenmuster im Bad</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="photo"
+                src="/bilder/bad-abendfenster.jpg"
+                width="1080"
+                height="1440"
+                alt="Badfenster mit Blumen in der Abenddämmerung"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Badfenster mit Blumen in der Abenddämmerung</figcaption>
             </figure>
           </div>
         </section>
@@ -155,6 +656,20 @@ export default function Home() {
           aria-labelledby="grundrisse-titel"
         >
           <h2 id="grundrisse-titel">Grundrisse</h2>
+          <figure className="info-poster">
+            <a href="/bilder/raumplan.jpg" aria-label="Raumplan für beide Geschosse größer öffnen">
+              <img
+                className="post-motif"
+                src="/bilder/raumplan.jpg"
+                width="1414"
+                height="2000"
+                alt="Im Erdgeschoss liegen Eingang, Flur, Wohnzimmer und Kaminzimmer. Die Treppe führt zum Flur, Schlafzimmer und Bad im Obergeschoss."
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <figcaption>Raumplan für Erd- und Obergeschoss</figcaption>
+          </figure>
           <div className="archive-photos">
             <figure>
               <details>
@@ -204,6 +719,34 @@ export default function Home() {
               Eintrag im hessischen Denkmalverzeichnis
             </a>
           </p>
+          <figure className="info-poster">
+            <a href="/bilder/balkeninschrift-1686.jpg">
+              <img
+                className="post-motif"
+                src="/bilder/balkeninschrift-1686.jpg"
+                width="1080"
+                height="1079"
+                alt="Nahaufnahme der weißen Inschrift „ANNO 1686“ auf dem dunklen Eckpfosten"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <figcaption>„ANNO 1686“ am Eckpfosten</figcaption>
+          </figure>
+          <figure className="info-poster">
+            <a href="/bilder/plakat-balkeninschrift.jpg">
+              <img
+                className="post-motif"
+                src="/bilder/plakat-balkeninschrift.jpg"
+                width="1273"
+                height="1800"
+                alt="Hexenhäuschen-Plakat mit Nahaufnahme der Balkeninschrift „ANNO 1686“, Hausansichten und Grundrissen"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <figcaption>Balkeninschrift von 1686 auf dem Hexenhäuschen-Plakat</figcaption>
+          </figure>
           <div className="archive-photos">
             <figure>
               <img
@@ -231,6 +774,42 @@ export default function Home() {
               />
               <figcaption>Die Alte Bogengasse 21</figcaption>
             </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/historisch-hexenhaeuschen.jpg"
+                width="960"
+                height="1440"
+                alt="Mehrere Personen stehen vor der Fachwerkfassade. Am Eckpfosten ist die Balkeninschrift zu erkennen."
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Vor dem Hexenhäuschen</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/historisch-haustuer.jpg"
+                width="960"
+                height="1440"
+                alt="Eine Frau hält ein Kleinkind im Türrahmen. Vor der Tür steht ein Kinderwagen."
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Begegnung an der Haustür</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/historisch-eingang.jpg"
+                width="960"
+                height="1440"
+                alt="Zwei Erwachsene und ein Kind stehen auf den Stufen vor einem Fachwerkeingang."
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Gruppenfoto auf der Eingangsstufe</figcaption>
+            </figure>
           </div>
         </section>
         <section className="split">
@@ -254,9 +833,8 @@ export default function Home() {
             </p>
             <p>
               Wenn ihr vorab einen Tisch reservieren oder eine Stadtführung
-              organisieren möchtet, sprecht uns gerne an. Im Haus haben wir
-              schon Arbeiten von Sophie Klein und aus Uli Gaspers Reihe
-              „Enclosures“ gezeigt. Fragt uns gerne, was gerade hängt.
+              organisieren möchtet, sprecht uns gerne an. Im Haus zeigen wir
+              auch gelegentlich <a href="#kunst">kleine Kunstausstellungen</a>.
             </p>
           </div>
           <div
@@ -282,6 +860,142 @@ export default function Home() {
                 </a>
               </li>
             </ul>
+          </div>
+        </section>
+        <section id="kunst" className="tint" aria-labelledby="kunst-titel">
+          <h2 id="kunst-titel">Kunst im Hexenhäuschen</h2>
+          <p>
+            Ab und zu zeigen wir im Hexenhäuschen kleine Ausstellungen.
+            Zu sehen waren zum Beispiel Arbeiten von Sophie Klein und Antje Zahn
+            sowie Werke aus Uli Gaspers Reihe „Enclosures“. Wenn ihr wissen möchtet, was während
+            eures Aufenthalts zu sehen ist, <a href="#anreise">fragt uns gerne</a>.
+          </p>
+          <div className="archive-photos">
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/kunst-im-hexenhaeuschen.jpg"
+                width="1440"
+                height="960"
+                alt="Plakat mit dem Schriftzug „Kunst im Hexenhäuschen“ an einer Steinmauer"
+                loading="lazy"
+              />
+              <figcaption>Ausstellungsplakat</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/jeliel-sophie-klein.jpg"
+                width="1440"
+                height="960"
+                alt="Abstraktes Bild in Türkis, Grau und Weiß vor einer Steinmauer"
+                loading="lazy"
+              />
+              <figcaption>„JELIEL“ von Sophie Klein</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/uli-gasper-enclosures.jpg"
+                width="1440"
+                height="960"
+                alt="Längliches Fundstück in einem dunklen Holzkasten an einer Steinwand"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Aus der Reihe „Enclosures“ von Uli Gasper</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/antje-zahn-ausstellungsansicht.jpg"
+                width="1440"
+                height="755"
+                alt="Zwei rotfarbene Arbeiten in weißen Rahmen an einer Zimmerecke"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Arbeiten von Antje Zahn im Hexenhäuschen</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/antje-zahn-acrylminiatur.jpg"
+                width="1440"
+                height="960"
+                alt="Abstraktes Acrylbild in Rosa, Blau und Orange an einer Steinwand"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Acrylminiatur von Antje Zahn</figcaption>
+            </figure>
+          </div>
+          <div className="guide-group" aria-labelledby="fotoleinwaende-titel">
+            <h3 id="fotoleinwaende-titel">Dreieichenhain auf Leinwand</h3>
+            <p>
+              Die gezeigten Fotomotive könnt ihr als Leinwanddrucke kaufen.
+              Für Preise und verfügbare Formate{" "}
+              <a href="mailto:marc.w@sabocon.com?subject=Anfrage%20zu%20Fotoleinw%C3%A4nden">
+                fragt uns per E-Mail
+              </a>.
+            </p>
+            <div className="archive-photos">
+              <figure>
+                <img
+                  className="post-motif"
+                  src="/bilder/fotoleinwand-dreieichenhain.jpg"
+                  width="1440"
+                  height="960"
+                  alt="Drei Fotoleinwände mit Marktstand vor der Burg, blühenden Zweigen am Fachwerk und einer Altstadtgasse im Abendrot"
+                  loading="lazy"
+                />
+                <figcaption>Markt an der Burg, Frühlingsblüte und Altstadt im Abendrot</figcaption>
+              </figure>
+              <figure>
+                <img
+                  className="post-motif"
+                  src="/bilder/fotoleinwand-stadttor.jpg"
+                  width="1440"
+                  height="1080"
+                  alt="Leinwanddruck mit einem verschneiten Stadttor in der Abenddämmerung, mit sichtbarem Holzrahmen auf der Rückseite"
+                  loading="lazy"
+                />
+                <figcaption>Stadttor im Schnee</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div className="guide-group" id="gutscheine" aria-labelledby="gutscheine-titel">
+            <h3 id="gutscheine-titel">Übernachtungsgutscheine</h3>
+            <p>
+              Verschenkt eine Übernachtung im Hexenhäuschen mitten in der
+              Altstadt von Dreieichenhain. Schreibt uns für Preise und Details
+              zum Gutschein.
+            </p>
+            <p>
+              <a className="button" href="mailto:marc.w@sabocon.com?subject=Anfrage%20zum%20%C3%9Cbernachtungsgutschein">
+                Gutschein per E-Mail anfragen
+              </a>
+            </p>
+            <div className="archive-photos">
+              <img
+                className="post-motif"
+                src="/bilder/gutschein-kartenstapel.jpg"
+                width="1440"
+                height="960"
+                alt="Stapel grüner Übernachtungsgutscheine mit einem Foto des Hexenhäuschens"
+                loading="lazy"
+                decoding="async"
+              />
+              <img
+                className="post-motif"
+                src="/bilder/gutschein-kartenpaar.jpg"
+                width="1440"
+                height="960"
+                alt="Zwei versetzt liegende Gutscheinkarten mit Fachwerkfassade und rotem Herz"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
           </div>
         </section>
         <section id="ort" className="split tint">
@@ -332,9 +1046,21 @@ export default function Home() {
               alt="Luftbild der grünen Dreieichenhainer Altstadt mit Burg Hayn und einem grünen Wegweiser zum Hexenhäuschen"
             />
             <figcaption>
-              Das Hexenhäuschen mitten in der Altstadt von Dreieichenhain,
-              umgeben von Gärten und Grün.
+              Die grüne Markierung zeigt das Hexenhäuschen in der Alten
+              Bogengasse 25, mitten in der Altstadt von Dreieichenhain.{" "}
+              <a href="#anreise">Anreise &amp; Parken</a>
             </figcaption>
+          </figure>
+          <figure className="aerial-photo" id="frankfurt">
+            <img
+              src="/bilder/frankfurt-und-hexenhaeuschen.jpg"
+              width="1600"
+              height="1174"
+              loading="lazy"
+              decoding="async"
+              alt="Collage mit der Frankfurter Skyline am Main und dem Fachwerkgiebel des Hexenhäuschens"
+            />
+            <figcaption>Nur rund 15 km von Frankfurt am Main entfernt.</figcaption>
           </figure>
         </section>
         <section
@@ -365,15 +1091,29 @@ export default function Home() {
               <a href="#buchen">Übernachtung buchen</a>
             </div>
           </div>
-          <img
-            className="post-motif"
-            src="/bilder/festmotiv.jpg"
-            width="1440"
-            height="1057"
-            alt="Collage mit Burgbroschüre und Hexenhäuschen. Feiern in historischem Ambiente und um die Ecke wohnen."
-            loading="lazy"
-            decoding="async"
-          />
+          <div className="event-photos">
+            <img
+              className="post-motif"
+              src="/bilder/festmotiv.jpg"
+              width="1440"
+              height="1057"
+              alt="Collage mit Burgbroschüre und Hexenhäuschen. Feiern in historischem Ambiente und um die Ecke wohnen."
+              loading="lazy"
+              decoding="async"
+            />
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/burgfestspiele-2024.jpg"
+                width="1440"
+                height="1080"
+                alt="Aufgefächerte Programmhefte der Burgfestspiele mit einem Foto des Hexenhäuschens"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Burgfestspiele Dreieichenhain 2024</figcaption>
+            </figure>
+          </div>
         </section>
         <TownGallery>
           <h2 id="ortsgalerie-titel">Dreieichenhain in Bildern</h2>
@@ -474,9 +1214,61 @@ export default function Home() {
               </button>
               <figcaption>Burg Hayn und Burgkirche am Weiher</figcaption>
             </figure>
+            <figure>
+              <button type="button" aria-label="Beleuchtete Burg Hayn in der Dämmerung vergrößern">
+                <img
+                  src="/bilder/burg-hayn-daemmerung.jpg"
+                  alt="Beleuchtete Burg Hayn in der Dämmerung"
+                  width="1600"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <figcaption>Beleuchtete Burg Hayn in der Dämmerung</figcaption>
+            </figure>
+            <figure>
+              <button type="button" aria-label="Burgweiher zur blauen Stunde vergrößern">
+                <img
+                  src="/bilder/burgweiher-blaue-stunde.jpg"
+                  alt="Burgweiher zur blauen Stunde"
+                  width="1600"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <figcaption>Burgweiher zur blauen Stunde</figcaption>
+            </figure>
+            <figure>
+              <button type="button" aria-label="Beleuchtete Burgmauern bei Nacht vergrößern">
+                <img
+                  src="/bilder/burgmauern-bei-nacht.jpg"
+                  alt="Beleuchtete Burgmauern bei Nacht"
+                  width="1600"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <figcaption>Beleuchtete Burgmauern bei Nacht</figcaption>
+            </figure>
+            <figure>
+              <button type="button" aria-label="Weiher mit Seerosen und Spiegelungen vergrößern">
+                <img
+                  src="/bilder/weiher-mit-seerosen.jpg"
+                  alt="Weiher mit Seerosen und Spiegelungen"
+                  width="1600"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <figcaption>Weiher mit Seerosen und Spiegelungen</figcaption>
+            </figure>
           </div>
           <details className="town-more">
-            <summary>Weitere 15 Fotos ansehen</summary>
+            <summary>Weitere 23 Fotos ansehen</summary>
             <div className="town-gallery">
               <figure>
                 <button
@@ -720,6 +1512,110 @@ export default function Home() {
                 </button>
                 <figcaption>Herbstfarben am Wasser</figcaption>
               </figure>
+              <figure>
+                <button type="button" aria-label="Burg Hayn unter blauem Himmel vergrößern">
+                  <img
+                    src="/bilder/burg-hayn-sommer.jpg"
+                    alt="Burgmauern mit rot-gelber Fahne und dem Turm der Burgkirche"
+                    width="1152"
+                    height="1440"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+                <figcaption>Burg Hayn unter blauem Himmel</figcaption>
+              </figure>
+              <figure>
+                <button type="button" aria-label="Durch den Steinbogen zum Spielplatz vergrößern">
+                  <img
+                    src="/bilder/steinbogen-spielplatz.jpg"
+                    alt="Sonnenlicht über einem Steinbogen mit Blick auf den Spielplatz"
+                    width="1152"
+                    height="1440"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+                <figcaption>Durch den Steinbogen zum Spielplatz</figcaption>
+              </figure>
+              <figure>
+                <button type="button" aria-label="Burg Hayn im goldenen Abendlicht vergrößern">
+                  <img
+                    src="/bilder/burg-hayn-abendlicht.jpg"
+                    alt="Burgruine mit Garten und tief stehender Sonne"
+                    width="1152"
+                    height="1440"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+                <figcaption>Burg Hayn im goldenen Abendlicht</figcaption>
+              </figure>
+              <figure>
+                <button type="button" aria-label="An der Gelateria Altstadt vergrößern">
+                  <img
+                    src="/bilder/gelateria-altstadt.jpg"
+                    alt="Fachwerkhaus mit grünen Fensterläden und orangefarbenen Stühlen vor dem Eiscafé"
+                    width="1440"
+                    height="1081"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+                <figcaption>An der Gelateria Altstadt</figcaption>
+              </figure>
+              <figure>
+                <button type="button" aria-label="Burg und Burgkirche am Wasser vergrößern">
+                  <img
+                    src="/bilder/burg-am-weiher.jpg"
+                    alt="Burgmauern und Burgkirche spiegeln sich im Wasser"
+                    width="1440"
+                    height="1079"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+                <figcaption>Burg und Burgkirche am Wasser</figcaption>
+              </figure>
+              <figure>
+                <button type="button" aria-label="Abendsonne an der Burgmauer vergrößern">
+                  <img
+                    src="/bilder/weg-an-der-burg.jpg"
+                    alt="Geschwungener Weg und Bäume vor der Burgmauer im Abendlicht"
+                    width="1440"
+                    height="1080"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+                <figcaption>Abendsonne an der Burgmauer</figcaption>
+              </figure>
+              <figure>
+                <button type="button" aria-label="Blick zwischen Holzpfählen vergrößern">
+                  <img
+                    src="/bilder/holzpfaehle.jpg"
+                    alt="Holzpfähle ragen aus der Froschperspektive in den blauen Himmel"
+                    width="1152"
+                    height="1440"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+                <figcaption>Blick zwischen Holzpfählen</figcaption>
+              </figure>
+              <figure>
+                <button type="button" aria-label="Pferdekutsche am Stadttor vergrößern">
+                  <img
+                    src="/bilder/kutsche-am-tor.jpg"
+                    alt="Zwei Pferde ziehen eine Kutsche durch das Fachwerktor"
+                    width="1440"
+                    height="755"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+                <figcaption>Pferdekutsche am Stadttor</figcaption>
+              </figure>
             </div>
           </details>
         </TownGallery>
@@ -729,7 +1625,7 @@ export default function Home() {
           <p>
             Vom ersten Kaffee bis zum Abendessen erreicht ihr vieles zu Fuß. Für
             ein kleines Frühstück im Hexenhäuschen stehen euch Geschirr, Gläser,
-            Besteck, Wasserkocher, Kaffeemaschine und Minikühlschrank zur
+            Besteck, Wasserkocher, Nespresso-Maschine und Minikühlschrank zur
             Verfügung.
           </p>
           <nav aria-label="Essen und Einkaufen">
@@ -1243,6 +2139,52 @@ export default function Home() {
             </article>
           </div>
           <a href="#anreise">Anreise &amp; Parken</a>
+          <h3 id="wandertipps">Wandertipps rund ums Hexenhäuschen</h3>
+          <div className="mobility-grid">
+            <article>
+              <h4>Wald und Fachwerk</h4>
+              <p><strong>Ca. 1½ Stunden · leicht</strong></p>
+              <p>
+                Von der Altstadt aus geht es über Waldwege, an Wiesen und
+                Streuobstwiesen vorbei.
+              </p>
+              <p>
+                <a href="https://www.komoot.com/tour/2152609231">
+                  Waldtour auf Komoot öffnen
+                </a>
+              </p>
+              <figure className="info-poster">
+                <img
+                  className="post-motif"
+                  src="/bilder/wandertipp-wald-und-fachwerk.jpg"
+                  width="1024"
+                  height="1536"
+                  alt="Englisches Tourenplakat mit Waldweg und Hexenhäuschen"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+            </article>
+            <article>
+              <h4>Rundwanderung zum Keltendenkmal</h4>
+              <p><strong>19,6 km · ca. 5 Stunden · mittel</strong></p>
+              <p>
+                Unterwegs kommt ihr am Brunnen mit Blick aufs Obertor, an
+                Burg Hayn und am Keltendenkmal vorbei.
+              </p>
+              <figure className="info-poster">
+                <img
+                  className="post-motif"
+                  src="/bilder/wandertipp-rundwanderung.jpg"
+                  width="1024"
+                  height="1536"
+                  alt="Plakat zur Rundwanderung um Dreieichenhain"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+            </article>
+          </div>
         </section>
         <section id="anreise" className="split">
           <div>
@@ -1253,6 +2195,21 @@ export default function Home() {
               <br />
               63303 Dreieich
             </address>
+            <p><a href="#luftbild">Lage in der Altstadt ansehen</a></p>
+            <figure className="info-poster arrival-poster">
+              <a href="/bilder/anreise-plakat.jpg">
+                <img
+                  className="post-motif"
+                  src="/bilder/anreise-plakat.jpg"
+                  width="1414"
+                  height="2000"
+                  alt="Infoplakat mit Lage des Hexenhäuschens in der Alten Bogengasse, Parkplätzen und Hausgrundrissen"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <figcaption>Lageplan der Altstadt und Grundrisse des Hexenhäuschens</figcaption>
+            </figure>
           </div>
           <div>
             <p>
@@ -1335,8 +2292,9 @@ export default function Home() {
             <summary>Raumaufteilung und Ausstattung</summary>
             <p>
               Vom Eingang kommt ihr in den Flur mit der Treppe. Im Erdgeschoss
-              liegen Wohn- und Kaminzimmer sowie Minikühlschrank, Wasserkocher,
-              Tassen und Tee. Oben liegen Flur, Schlafzimmer und Bad. Dort
+              liegen Wohn- und Kaminzimmer. Im Erdgeschoss stehen euch eine
+              Nespresso-Maschine, ein Minikühlschrank, ein Wasserkocher sowie
+              Tassen und Tee zur Verfügung. Oben liegen Flur, Schlafzimmer und Bad. Dort
               findet ihr auch Handtücher, einen Föhn und die Stereoanlage.
             </p>
             <p>
@@ -1351,20 +2309,92 @@ export default function Home() {
               Für mehr Sichtschutz am Badfenster könnt ihr ein kleines Handtuch
               davorhängen.
             </p>
+            <figure className="info-poster">
+              <img
+                className="post-motif"
+                src="/bilder/nespresso-maschine.jpg"
+                width="890"
+                height="1036"
+                alt="Schwarze Nespresso-Maschine mit Espressotasse und Kapseln"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Nespresso-Maschine</figcaption>
+            </figure>
           </details>
           <details>
-            <summary>WLAN, Geräte und Sicherheit</summary>
+            <summary>WLAN und Sicherheit</summary>
             <p>
-              Fürs WLAN scannt ihr vor Ort den QR-Code mit der Kamera eures
-              Smartphones und tippt auf „Verbinden“. Ein LAN-Anschluss ist auf
-              Anfrage möglich. Für Minikühlschrank und Wasserkocher schaltet ihr
-              die Steckdosenleiste im Regal ein. Der Fernseher läuft über den
-              Fire TV Stick. Für die PlayStation wählt ihr HDMI 1.
-              Kostenpflichtige Inhalte werden separat berechnet.
+              Öffnet den QR-Code auf einem zweiten Bildschirm. Scannt ihn mit
+              der Kamera eures Smartphones und tippt auf „Verbinden“. Den
+              QR-Code findet ihr auch im Haus. Ein LAN-Anschluss ist auf
+              Anfrage möglich.
             </p>
+            <figure className="info-poster">
+              <a href="/bilder/wlan-gastzugang.png">
+                <img
+                  className="post-motif"
+                  src="/bilder/wlan-gastzugang.png"
+                  width="883"
+                  height="1250"
+                  alt="QR-Code zum Verbinden mit dem Gäste-WLAN im Hexenhäuschen"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>QR-Code für den WLAN-Gastzugang</figcaption>
+            </figure>
             <p>
               Es gibt einen Kohlenmonoxidmelder. Feuerlöscher findet ihr im
               Treppenhaus im Erdgeschoss und im ersten Stock.
+            </p>
+          </details>
+          <details>
+            <summary>Fernseher und HD+ WebStick</summary>
+            <p>
+              Schaltet den Fernseher mit der Samsung-Fernbedienung ein.
+              Drückt oben rechts die Taste „SOURCE“ und wählt{" "}
+              <strong>HDMI 2 für den HD+ WebStick</strong>. Ab dann benutzt
+              ihr die HD+-Fernbedienung für Sender und Apps.
+            </p>
+            <p>
+              Auf der HD+-Fernbedienung gibt es Direkttasten für HD+, Netflix,
+              Prime Video und YouTube.
+            </p>
+            <figure className="info-poster">
+              <a href="/bilder/tv-anleitung.png">
+                <img
+                  className="post-motif"
+                  src="/bilder/tv-anleitung.png"
+                  width="1060"
+                  height="1500"
+                  alt="TV-Anleitung mit Abbildungen der Samsung- und HD+-Fernbedienungen"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption>TV-Anleitung mit beiden Fernbedienungen</figcaption>
+            </figure>
+          </details>
+          <details>
+            <summary>Nespresso-Maschine, Wasserkocher und Minikühlschrank</summary>
+            <p>
+              Für einen Nespresso füllt ihr den Wassertank mit frischem Wasser
+              und schaltet die Maschine ein. Sobald sie aufgeheizt ist, legt
+              ihr eine passende Kapsel ein, schließt den Hebel, stellt eine
+              Tasse unter den Auslauf und wählt Espresso oder Lungo.
+            </p>
+            <p>
+              Für den Wasserkocher und den Minikühlschrank schaltet ihr die
+              Steckdosenleiste im Regal ein. Der Minikühlschrank ist vor
+              allem zum Kühlhalten gedacht. Wenn ihr mehr Platz zum Kühlen
+              braucht, sprecht uns gerne an.
+            </p>
+          </details>
+          <details>
+            <summary>Holzkamin</summary>
+            <p>
+              Der Holzkamin steht im Kaminzimmer im Erdgeschoss. Meldet euch
+              bitte vor dem Anheizen bei uns, damit wir die Nutzung mit euch
+              absprechen können.
             </p>
           </details>
           <details>
@@ -1401,11 +2431,21 @@ export default function Home() {
             </p>
             <p>
               We’ll share the Wi-Fi access details during your stay. A wired
-              connection is available on request. Switch on the power strip on
-              the shelf to use the fridge and kettle. The TV uses a Fire TV
-              Stick. Select HDMI 1 for the PlayStation. Paid content is charged
-              separately. There is a carbon monoxide detector, and fire
+              connection is available on request. There is a carbon monoxide detector, and fire
               extinguishers are in the stairwell on both floors.
+            </p>
+            <p>
+              Turn on the TV with the Samsung remote. Press SOURCE at the
+              top right and select HDMI 2 for the HD+ WebStick. Then use
+              the HD+ remote to choose channels and apps. It has shortcut
+              buttons for HD+, Netflix, Prime Video and YouTube.
+            </p>
+            <p>
+              For the Nespresso machine, fill the water tank and switch it on.
+              Once it has warmed up, insert a compatible capsule, close the
+              lever, place a cup under the spout and choose Espresso or Lungo.
+              Switch on the power strip on the shelf to use the mini fridge
+              and kettle. Let us know if you need more fridge space.
             </p>
             <p>
               Please arrange key return with us in advance and check out by
@@ -1703,6 +2743,15 @@ export default function Home() {
         </a>
         <a href="mailto:marc.w@sabocon.com">Kontakt</a>
         <Link href="/impressum">Impressum</Link>
+        <div className="footer-motif" aria-hidden="true">
+          <img
+            src="/bilder/marke-abschluss.jpg"
+            width="833"
+            height="653"
+            alt=""
+            loading="lazy"
+          />
+        </div>
       </footer>
     </>
   );
