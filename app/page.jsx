@@ -1,3 +1,4 @@
+import Link from "next/link";
 import TownGallery from "./town-gallery";
 
 export default function Home() {
@@ -194,7 +195,9 @@ export default function Home() {
             Schaut vor dem Hexenhäuschen einmal nach oben. Am Eckpfosten im
             Obergeschoss entdeckt ihr die Inschrift „ANNO 1686 IF H“. Im Giebel
             sitzt ein Feuerbock, eine verzierte Fachwerkfigur. Das Haus steht
-            als Einzeldenkmal in der historischen Altstadt.
+            als Einzeldenkmal in der historischen Altstadt. An der Fassade
+            hängt noch eine alte Holzleiter aus der Zeit, als das Haus zu
+            einem bäuerlichen Anwesen gehörte.
           </p>
           <p>
             <a href="https://denkxweb.denkmalpflege-hessen.de/41804/">
@@ -248,6 +251,12 @@ export default function Home() {
               Seit über sechs Jahren sind wir Airbnb-Superhosts. Marc engagiert
               sich außerdem als Airbnb Ambassador und Community Leader für
               Hessen.
+            </p>
+            <p>
+              Wenn ihr vorab einen Tisch reservieren oder eine Stadtführung
+              organisieren möchtet, sprecht uns gerne an. Im Haus haben wir
+              schon Arbeiten von Sophie Klein und aus Uli Gaspers Reihe
+              „Enclosures“ gezeigt. Fragt uns gerne, was gerade hängt.
             </p>
           </div>
           <div
@@ -336,8 +345,9 @@ export default function Home() {
           <div>
             <h2 id="feste-titel">Feiern in Dreieichenhain</h2>
             <p>
-              Ob Haaner Kerb, Burgfest, Weihnachtsmarkt oder Burgfestspiele: Vom
-              Hexenhäuschen aus seid ihr zu Fuß mittendrin.
+              Vom Hexenhäuschen aus erreicht ihr die Haaner Kerb, das Burgfest
+              mit Handwerkermarkt, die Burgfestspiele, „Jazz in der Burg“,
+              den Töpfermarkt und den Weihnachtsmarkt zu Fuß.
             </p>
             <p>
               Ihr plant selbst eine Hochzeit, einen Geburtstag oder ein
@@ -346,6 +356,9 @@ export default function Home() {
               anschließend gleich um die Ecke im Hexenhäuschen übernachten.
             </p>
             <div className="actions">
+              <a href="https://www.dreieich.de/freizeit-entdecken/kunst-kultur/feste-und-maerkte/">
+                Feste und Märkte im Veranstaltungskalender
+              </a>
               <a href="https://www.burg-mieten.de/">
                 Räume auf Burg Hayn ansehen
               </a>
@@ -785,6 +798,16 @@ export default function Home() {
                 <p>Brötchen, frische Backwaren, Snacks und Kaffee.</p>
                 <a href="tel:+49610384985">06103 84985</a>
               </li>
+              <li>
+                <strong>Bäckerei Klein</strong>
+                <p>
+                  Brot, Kuchen und eine Sitzecke zum Frühstücken in der
+                  Dreieichenhainer Filiale.
+                </p>
+                <a href="https://baeckerei-klein-dreieich.de/">
+                  Website der Bäckerei Klein
+                </a>
+              </li>
             </ul>
           </article>
           <article className="guide-group" id="altstadtlokale">
@@ -1031,6 +1054,13 @@ export default function Home() {
                 </p>
                 <a href="tel:+496102300023">06102 300023</a>
               </li>
+              <li>
+                <strong>TVD-Gaststätte</strong>
+                <br />
+                Koberstädter Straße 8
+                <p>Griechische und internationale Küche am Sportgelände.</p>
+                <a href="tel:+49610384771">06103 84771</a>
+              </li>
             </ul>
           </article>
           <article className="guide-group" id="lebensmittel">
@@ -1087,9 +1117,10 @@ export default function Home() {
         >
           <h2 id="ausfluege-titel">Ausflüge &amp; Sehenswürdigkeiten</h2>
           <p>
-            Vor der Haustür beginnt die historische Altstadt mit ihren
-            Fachwerkhäusern. Für längere Touren könnt ihr Dreieich und die
-            Umgebung zu Fuß oder mit dem Rad erkunden.
+            Vor der Haustür beginnt die historische Altstadt. Rund 100
+            denkmalgeschützte Fachwerkhäuser aus dem 16. bis 19. Jahrhundert
+            stehen hier rund um die Burg Hayn. Die mittelalterliche Stadtmauer
+            umschließt den alten Ortskern bis heute.
           </p>
           <div className="mobility-grid">
             <article>
@@ -1108,13 +1139,19 @@ export default function Home() {
                 Verbunden mit einem Bummel durch die Altstadt ist die Burg Hayn
                 ein gutes erstes Ziel. Im Museum erfahrt ihr mehr über die
                 Geschichte der Burg und Dreieichenhains. Dazu gibt es wechselnde
-                Ausstellungen.
+                Ausstellungen. Am Burgweiher habt ihr einen Blick auf die
+                Burgkirche und die Reste des Palas. Gegenüber der Burg steht
+                das ehemalige Gemeindewirtshaus „Zur Alten Burg“ aus dem
+                Jahr 1553.
               </p>
               <div className="actions">
                 <a href="https://de.wikipedia.org/wiki/Burg_Hayn">
                   Geschichte der Burg Hayn
                 </a>
                 <a href="https://dreieich-museum.de">Dreieich-Museum</a>
+                <a href="https://denkxweb.denkmalpflege-hessen.de/41833/">
+                  Denkmalverzeichnis zur Alten Burg
+                </a>
               </div>
             </article>
             <article>
@@ -1140,8 +1177,8 @@ export default function Home() {
                   </a>
                 </li>
               </ul>
-              <a href="https://www.dreieichenhain.de">
-                Weitere Rundgänge und Mühlenwanderungen
+              <a href="https://www.dreieich.de/freizeit-entdecken/sehenswertes-besichtigen/stadtfuehrungen-rundgaenge/">
+                Weitere Stadtführungen und Rundgänge
               </a>
             </article>
             <article>
@@ -1156,16 +1193,31 @@ export default function Home() {
                   längere Runde
                 </li>
                 <li>
-                  <strong>Villenkolonie Buchschlag</strong> · Spaziergang für
-                  Architekturinteressierte
+                  <strong>Villenkolonie Buchschlag</strong> · Spaziergang
+                  vorbei an denkmalgeschützten Jugendstilvillen
+                </li>
+                <li>
+                  <strong>50. Breitengrad</strong> · Markierung in der
+                  Fahrgasse in Dreieichenhain
+                </li>
+                <li>
+                  <strong>Schloss Philippseich und Hofgut Neuhof</strong> ·
+                  historische Anlagen in Götzenhain
+                </li>
+                <li>
+                  <strong>Evangelische Kirche in Offenthal</strong> ·
+                  gotisches Bauwerk im alten Ortskern
                 </li>
               </ul>
               <div className="actions">
-                <a href="https://www.dreieich.de/tourismus/sehenswertes/sehenswuerdigkeiten/_5_020_030_sehenswuerdigkeiten.php">
+                <a href="https://www.dreieich.de/freizeit-entdecken/sehenswertes-besichtigen/sehenswuerdigkeiten/">
                   Sehenswürdigkeiten der Stadt Dreieich
                 </a>
                 <a href="https://www.bikemap.net/de/l/2935220/">
                   Radrouten auf Bikemap
+                </a>
+                <a href="https://lastenrad.adfc-dreieich.de/">
+                  Lastenräder beim ADFC Dreieich ausleihen
                 </a>
               </div>
             </article>
@@ -1211,9 +1263,11 @@ export default function Home() {
               </strong>
             </p>
             <p>
-              Zum Be- und Entladen könnt ihr direkt vor das Haus fahren. Bitte
-              parkt nicht auf dem Parkplatz gegenüber. Etwa 200 Meter vom Haus
-              entfernt könnt ihr kostenlos und ohne Parkscheibe parken.
+              Zum Be- und Entladen könnt ihr direkt vor das Haus fahren. Die
+              Alte Bogengasse ist schmal und liegt in der verkehrsberuhigten
+              Altstadt. Bitte parkt nicht auf dem Parkplatz gegenüber. Etwa
+              200 Meter vom Haus entfernt könnt ihr kostenlos und ohne
+              Parkscheibe parken.
             </p>
             <div className="actions">
               <a href="https://www.google.com/maps?cid=4465664274922527778">
@@ -1286,6 +1340,12 @@ export default function Home() {
               findet ihr auch Handtücher, einen Föhn und die Stereoanlage.
             </p>
             <p>
+              Im Wohnzimmer gibt es einen Schreibtisch. Geschirr und Besteck
+              findet ihr im Schränkchen unter dem Fernseher. Im Kaminzimmer
+              liegt Lesestoff bereit. Weitere Handtücher und Toilettenpapier
+              findet ihr im Badezimmerschrank.
+            </p>
+            <p>
               Zum Lüften im Erdgeschoss lässt sich das Fenster im Treppenhaus
               öffnen. Die historische Badezimmertür schließt nicht vollständig.
               Für mehr Sichtschutz am Badfenster könnt ihr ein kleines Handtuch
@@ -1333,6 +1393,11 @@ export default function Home() {
               upstairs. Downstairs, only the stairwell window opens. The
               historic bathroom door does not close fully. You can hang a small
               towel over the bathroom window for privacy.
+            </p>
+            <p>
+              There is a desk in the living room. Dishes and cutlery are in
+              the cabinet under the TV, and there are books in the fireplace
+              room. Spare towels and toilet paper are in the bathroom cabinet.
             </p>
             <p>
               We’ll share the Wi-Fi access details during your stay. A wired
@@ -1432,7 +1497,8 @@ export default function Home() {
               <p>
                 Vom Bahnhof Dreieich-Dreieichenhain (Dreieichbahn) sind es laut
                 Wegskizze etwa neun Minuten zu Fuß zum Hexenhäuschen.
-                Bushaltestellen liegen ebenfalls in der Nähe. Die Dreieichbahn{" "}
+                Die Bushaltestellen „Burg Hayn“ und „Dreieichplatz“ liegen
+                ebenfalls in der Nähe. Die Dreieichbahn{" "}
                 <strong>RB&nbsp;61</strong> hält in Dreieich-Dreieichenhain. Sie
                 verbindet den Ort mit Dreieich-Buchschlag und fährt je nach
                 Verbindung weiter Richtung Neu-Isenburg und Frankfurt. In der
@@ -1444,6 +1510,8 @@ export default function Home() {
                 <strong>Dreieich-Buchschlag</strong> auf die RB&nbsp;61. Für die
                 Anreise vom Flughafen gebt ihr am besten direkt{" "}
                 <strong>Dreieich-Dreieichenhain Bahnhof</strong> als Ziel ein.
+                Zwischen dem Flughafen und Dreieich-Buchschlag fährt unter
+                anderem die Buslinie <strong>OF-64</strong>.
               </p>
               <div className="actions">
                 <a href="https://www.rmv.de/c/de/fahrplan">
@@ -1634,6 +1702,7 @@ export default function Home() {
           Facebook
         </a>
         <a href="mailto:marc.w@sabocon.com">Kontakt</a>
+        <Link href="/impressum">Impressum</Link>
       </footer>
     </>
   );
