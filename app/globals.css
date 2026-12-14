@@ -25,6 +25,7 @@ a:focus-visible {
 }
 header,
 main > section,
+.wall-backdrop > section,
 footer {
   padding: clamp(1.2rem, 5vw, 5rem);
   max-width: 1440px;
@@ -146,6 +147,19 @@ h3 {
 }
 .tint {
   background: #eaf0e0;
+}
+.wall-backdrop {
+  padding: clamp(2rem, 8vh, 6rem) clamp(1rem, 8vw, 8rem);
+  background: #77685f url("/bilder/steinmauer-hintergrund.webp") right bottom / cover no-repeat;
+}
+.wall-backdrop > section {
+  background: rgb(252 252 246 / 94%);
+  border-radius: var(--image-radius);
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .wall-backdrop {
+    background-attachment: fixed;
+  }
 }
 .booking {
   background: var(--green);

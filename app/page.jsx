@@ -2084,109 +2084,111 @@ export default function Home() {
             </figure>
           </div>
         </section>
-        <section id="kunst" className="tint" aria-labelledby="kunst-titel">
-          <h2 id="kunst-titel">Kunst im Hexenhäuschen</h2>
-          <p>
-            Ab und zu zeigen wir im Hexenhäuschen kleine Ausstellungen.
-            Zu sehen waren zum Beispiel Arbeiten von Sophie Klein und Antje Zahn
-            sowie Werke aus Uli Gaspers Reihe „Enclosures“. Wenn ihr wissen möchtet, was während
-            eures Aufenthalts zu sehen ist, <a href="#anreise">fragt uns gerne</a>.
-          </p>
-          <div className="archive-photos">
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/kunst-im-hexenhaeuschen.jpg"
-                width="1440"
-                height="960"
-                alt="Plakat mit dem Schriftzug „Kunst im Hexenhäuschen“ an einer Steinmauer"
-                loading="lazy"
-              />
-              <figcaption>Ausstellungsplakat</figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/jeliel-sophie-klein.jpg"
-                width="1440"
-                height="960"
-                alt="Abstraktes Bild in Türkis, Grau und Weiß vor einer Steinmauer"
-                loading="lazy"
-              />
-              <figcaption>„JELIEL“ von Sophie Klein</figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/uli-gasper-enclosures.jpg"
-                width="1440"
-                height="960"
-                alt="Längliches Fundstück in einem dunklen Holzkasten an einer Steinwand"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Aus der Reihe „Enclosures“ von Uli Gasper</figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/antje-zahn-ausstellungsansicht.jpg"
-                width="1440"
-                height="755"
-                alt="Zwei rotfarbene Arbeiten in weißen Rahmen an einer Zimmerecke"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Arbeiten von Antje Zahn im Hexenhäuschen</figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/antje-zahn-acrylminiatur.jpg"
-                width="1440"
-                height="960"
-                alt="Abstraktes Acrylbild in Rosa, Blau und Orange an einer Steinwand"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Acrylminiatur von Antje Zahn</figcaption>
-            </figure>
-          </div>
-          <div className="guide-group" aria-labelledby="fotoleinwaende-titel">
-            <h3 id="fotoleinwaende-titel">Dreieichenhain auf Leinwand</h3>
+        <div className="wall-backdrop">
+          <section id="kunst" className="tint" aria-labelledby="kunst-titel">
+            <h2 id="kunst-titel">Kunst im Hexenhäuschen</h2>
             <p>
-              Die gezeigten Fotomotive könnt ihr als Leinwanddrucke kaufen.
-              Für Preise und verfügbare Formate{" "}
-              <a href="mailto:marc.w@sabocon.com?subject=Anfrage%20zu%20Fotoleinw%C3%A4nden">
-                fragt uns per E-Mail
-              </a>.
+              Ab und zu zeigen wir im Hexenhäuschen kleine Ausstellungen.
+              Zu sehen waren zum Beispiel Arbeiten von Sophie Klein und Antje Zahn
+              sowie Werke aus Uli Gaspers Reihe „Enclosures“. Wenn ihr wissen möchtet, was während
+              eures Aufenthalts zu sehen ist, <a href="#anreise">fragt uns gerne</a>.
             </p>
             <div className="archive-photos">
               <figure>
                 <img
                   className="post-motif"
-                  src="/bilder/fotoleinwand-dreieichenhain.jpg"
+                  src="/bilder/kunst-im-hexenhaeuschen.jpg"
                   width="1440"
                   height="960"
-                  alt="Drei Fotoleinwände mit Marktstand vor der Burg, blühenden Zweigen am Fachwerk und einer Altstadtgasse im Abendrot"
+                  alt="Plakat mit dem Schriftzug „Kunst im Hexenhäuschen“ an einer Steinmauer"
                   loading="lazy"
                 />
-                <figcaption>Markt an der Burg, Frühlingsblüte und Altstadt im Abendrot</figcaption>
+                <figcaption>Ausstellungsplakat</figcaption>
               </figure>
               <figure>
                 <img
                   className="post-motif"
-                  src="/bilder/fotoleinwand-stadttor.jpg"
+                  src="/bilder/jeliel-sophie-klein.jpg"
                   width="1440"
-                  height="1080"
-                  alt="Leinwanddruck mit einem verschneiten Stadttor in der Abenddämmerung, mit sichtbarem Holzrahmen auf der Rückseite"
+                  height="960"
+                  alt="Abstraktes Bild in Türkis, Grau und Weiß vor einer Steinmauer"
                   loading="lazy"
                 />
-                <figcaption>Stadttor im Schnee</figcaption>
+                <figcaption>„JELIEL“ von Sophie Klein</figcaption>
+              </figure>
+              <figure>
+                <img
+                  className="post-motif"
+                  src="/bilder/uli-gasper-enclosures.jpg"
+                  width="1440"
+                  height="960"
+                  alt="Längliches Fundstück in einem dunklen Holzkasten an einer Steinwand"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>Aus der Reihe „Enclosures“ von Uli Gasper</figcaption>
+              </figure>
+              <figure>
+                <img
+                  className="post-motif"
+                  src="/bilder/antje-zahn-ausstellungsansicht.jpg"
+                  width="1440"
+                  height="755"
+                  alt="Zwei rotfarbene Arbeiten in weißen Rahmen an einer Zimmerecke"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>Arbeiten von Antje Zahn im Hexenhäuschen</figcaption>
+              </figure>
+              <figure>
+                <img
+                  className="post-motif"
+                  src="/bilder/antje-zahn-acrylminiatur.jpg"
+                  width="1440"
+                  height="960"
+                  alt="Abstraktes Acrylbild in Rosa, Blau und Orange an einer Steinwand"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>Acrylminiatur von Antje Zahn</figcaption>
               </figure>
             </div>
-          </div>
-        </section>
+            <div className="guide-group" aria-labelledby="fotoleinwaende-titel">
+              <h3 id="fotoleinwaende-titel">Dreieichenhain auf Leinwand</h3>
+              <p>
+                Die gezeigten Fotomotive könnt ihr als Leinwanddrucke kaufen.
+                Für Preise und verfügbare Formate{" "}
+                <a href="mailto:marc.w@sabocon.com?subject=Anfrage%20zu%20Fotoleinw%C3%A4nden">
+                  fragt uns per E-Mail
+                </a>.
+              </p>
+              <div className="archive-photos">
+                <figure>
+                  <img
+                    className="post-motif"
+                    src="/bilder/fotoleinwand-dreieichenhain.jpg"
+                    width="1440"
+                    height="960"
+                    alt="Drei Fotoleinwände mit Marktstand vor der Burg, blühenden Zweigen am Fachwerk und einer Altstadtgasse im Abendrot"
+                    loading="lazy"
+                  />
+                  <figcaption>Markt an der Burg, Frühlingsblüte und Altstadt im Abendrot</figcaption>
+                </figure>
+                <figure>
+                  <img
+                    className="post-motif"
+                    src="/bilder/fotoleinwand-stadttor.jpg"
+                    width="1440"
+                    height="1080"
+                    alt="Leinwanddruck mit einem verschneiten Stadttor in der Abenddämmerung, mit sichtbarem Holzrahmen auf der Rückseite"
+                    loading="lazy"
+                  />
+                  <figcaption>Stadttor im Schnee</figcaption>
+                </figure>
+              </div>
+            </div>
+          </section>
+        </div>
         <section id="anreise" className="split">
           <div>
             <p className="eyebrow">Gästeinfos</p>
