@@ -79,19 +79,20 @@ nav,
   gap: clamp(1.5rem, 5vw, 5rem);
   align-items: center;
 }
-.hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
+main > .hero {
+  max-width: none;
+  min-height: 100svh;
+  padding-inline: max(clamp(1.2rem, 5vw, 5rem), calc((100% - 78rem) / 2));
+  background: #263b27 url("/bilder/hero-altstadt.webp") center / cover no-repeat;
 }
-.hero:before {
-  content: "";
-  position: absolute;
-  inset: 44% 0 0 46%;
-  background: var(--green);
-  transform: skewY(-16deg);
-  transform-origin: top right;
-  z-index: -1;
+.hero > div {
+  padding: clamp(1rem, 3vw, 2.5rem);
+  border-radius: var(--image-radius);
+  background: rgb(252 252 246 / 94%);
+}
+.hero h1 {
+  font-size: clamp(2.6rem, 6vw, 6.4rem);
+  overflow-wrap: anywhere;
 }
 h1,
 h2,
@@ -178,9 +179,6 @@ section {
   .hero,
   .split {
     grid-template-columns: 1fr;
-  }
-  .hero:before {
-    inset: 54% 0 0;
   }
   .cards {
     grid-auto-flow: column;
@@ -269,10 +267,14 @@ section {
 .house-gallery-heading {
   margin: 2rem 0 1rem;
 }
-.house-gallery,
 .town-gallery {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.house-gallery {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 1rem;
 }
 .house-gallery figure {
@@ -293,13 +295,17 @@ section {
   object-fit: cover;
 }
 @media (max-width: 750px) {
-  .house-gallery,
+  .house-gallery {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
   .town-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 430px) {
-  .house-gallery,
+  .house-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   .town-gallery {
     grid-template-columns: 1fr;
   }
@@ -537,6 +543,47 @@ section {
 @media (max-width: 480px) {
   .archive-photos {
     grid-template-columns: 1fr;
+  }
+}
+#historische-fotos .archive-photos {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 1.5rem;
+}
+@media (max-width: 480px) {
+  #historische-fotos .archive-photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  :is(.house-gallery, #historische-fotos .archive-photos) figure:hover {
+    position: relative;
+    z-index: 1;
+  }
+  :is(.house-gallery, #historische-fotos .archive-photos) figure > img {
+    transform-origin: center top;
+    pointer-events: none;
+  }
+  :is(.house-gallery, #historische-fotos .archive-photos) figure:hover > img {
+    transform: scale(2);
+    box-shadow: 0 0.6rem 1.6rem rgb(0 0 0 / 28%);
+  }
+  @media (min-width: 751px) {
+    .house-gallery figure:nth-child(6n + 1) > img { transform-origin: left top; }
+    .house-gallery figure:nth-child(6n) > img { transform-origin: right top; }
+  }
+  @media (431px <= width <= 750px) {
+    .house-gallery figure:nth-child(4n + 1) > img { transform-origin: left top; }
+    .house-gallery figure:nth-child(4n) > img { transform-origin: right top; }
+  }
+  @media (max-width: 430px) {
+    .house-gallery figure:nth-child(odd) > img { transform-origin: left top; }
+    .house-gallery figure:nth-child(even) > img { transform-origin: right top; }
+  }
+  #historische-fotos .archive-photos figure:nth-child(4n + 1) > img { transform-origin: left top; }
+  #historische-fotos .archive-photos figure:nth-child(4n) > img { transform-origin: right top; }
+  @media (max-width: 480px) {
+    #historische-fotos .archive-photos figure:nth-child(odd) > img { transform-origin: left top; }
+    #historische-fotos .archive-photos figure:nth-child(even) > img { transform-origin: right top; }
   }
 }
 .wall-logo {

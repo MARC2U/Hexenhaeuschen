@@ -30,7 +30,8 @@ export default function Home() {
           <div>
             <p className="eyebrow">Ferienhaus in Dreieichenhain</p>
             <h1>
-              Schräg schlafen.<span>Mitten in Dreieichenhain.</span>
+              Schräg schlafen.
+              <span>Mitten in der historischen Altstadt Dreieichenhains.</span>
             </h1>
             <p>
               Ein ganzes denkmalgeschütztes Fachwerkhaus von 1686 für euch. Die
@@ -88,6 +89,494 @@ export default function Home() {
               </p>
             </details>
           </div>
+        </section>
+        <section
+          className="tint"
+          id="grundrisse"
+          aria-labelledby="grundrisse-titel"
+        >
+          <h2 id="grundrisse-titel">Grundrisse</h2>
+          <figure className="info-poster">
+            <a href="/bilder/raumplan.jpg" aria-label="Raumplan für beide Geschosse größer öffnen">
+              <img
+                className="post-motif"
+                src="/bilder/raumplan.jpg"
+                width="1414"
+                height="2000"
+                alt="Im Erdgeschoss liegen Eingang, Flur, Wohnzimmer und Kaminzimmer. Die Treppe führt zum Flur, Schlafzimmer und Bad im Obergeschoss."
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <figcaption>Raumplan für Erd- und Obergeschoss</figcaption>
+          </figure>
+          <div className="archive-photos">
+            <figure>
+              <details>
+                <summary>Grundriss Erdgeschoss ansehen</summary>
+                <img
+                  className="post-motif"
+                  alt="Originalgrundriss des Hexenhäuschens, Erdgeschoss"
+                  src="/bilder/grundriss-erdgeschoss.jpg"
+                  width="1440"
+                  height="815"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </details>
+            </figure>
+            <figure>
+              <details>
+                <summary>Grundriss Obergeschoss ansehen</summary>
+                <img
+                  className="post-motif"
+                  alt="Originalgrundriss des Hexenhäuschens, Obergeschoss"
+                  src="/bilder/grundriss-obergeschoss.jpg"
+                  width="1440"
+                  height="815"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </details>
+            </figure>
+          </div>
+        </section>
+        <section className="split">
+          <div>
+            <p className="eyebrow">Eure Gastgeber</p>
+            <h2>Wir sind Heike &amp; Marc.</h2>
+          </div>
+          <div>
+            <p>
+              Wir wohnen gleich nebenan und freuen uns, euch persönlich zu
+              begrüßen. Vor eurer Anreise schicken wir euch Infos zum Haus und
+              unsere persönlichen Empfehlungen für Frühstück, Restaurants,
+              Veranstaltungen, Verkehrsverbindungen und Ausflüge. Während eures
+              Aufenthalts habt ihr eure Ruhe. Wenn ihr etwas braucht oder einen
+              Tipp möchtet, sind wir schnell erreichbar.
+            </p>
+            <p>
+              Seit über sechs Jahren sind wir Airbnb-Superhosts. Marc engagiert
+              sich außerdem als Airbnb Ambassador und Community Leader für
+              Hessen.
+            </p>
+            <p>
+              Wenn ihr vorab einen Tisch reservieren oder eine Stadtführung
+              organisieren möchtet, sprecht uns gerne an. Im Haus zeigen wir
+              auch gelegentlich <a href="#kunst">kleine Kunstausstellungen</a>.
+            </p>
+          </div>
+          <div
+            className="guest-ratings"
+            id="bewertungen"
+            aria-labelledby="bewertungen-titel"
+          >
+            <h3 id="bewertungen-titel">Das sagen unsere Gäste</h3>
+            <ul>
+              <li>
+                <strong>4,9 von 5</strong> auf Airbnb. Das Hexenhäuschen ist
+                Gästefavorit und gehört laut Airbnb zu den besten 5&nbsp;% der
+                infrage kommenden Unterkünfte.{" "}
+                <a href="https://www.airbnb.de/rooms/32150605#reviews">
+                  Bewertungen auf Airbnb lesen
+                </a>
+              </li>
+              <li>
+                <strong>Seit sechs Jahren durchgehend über 9 von 10</strong> auf
+                Booking.com, nach Angaben von Heike und Marc.{" "}
+                <a href="https://www.booking.com/hotel/de/hexenhauschen-dreieichenhain.de.html#tab-reviews">
+                  Bewertungen auf Booking.com lesen
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section id="essen-einkaufen" aria-labelledby="essen-titel">
+          <p className="eyebrow">Unsere Empfehlungen</p>
+          <h2 id="essen-titel">Essen, trinken &amp; einkaufen</h2>
+          <p>
+            Vom ersten Kaffee bis zum Abendessen erreicht ihr vieles zu Fuß. Für
+            ein kleines Frühstück im Hexenhäuschen stehen euch Geschirr, Gläser,
+            Besteck, Wasserkocher, Nespresso-Maschine und Minikühlschrank zur
+            Verfügung.
+          </p>
+          <nav aria-label="Essen und Einkaufen">
+            <a href="#fruehstueck">Frühstück &amp; Cafés</a>
+            <a href="#altstadtlokale">Restaurants</a>
+            <a href="#mitnehmen">Zum Mitnehmen</a>
+            <a href="#auswaerts-essen">In der Umgebung</a>
+            <a href="#lebensmittel">Lebensmittel</a>
+          </nav>
+          <aside className="guest-offer">
+            <h3>10 % für euch in der Gelateria Altstadt</h3>
+            <p>
+              In der Alten Bogengasse 37 bekommt ihr Eis, Kaffee, Kuchen, Torten
+              und kleine Snacks. Zeigt für den Rabatt bitte euren Hausschlüssel
+              vor.
+            </p>
+            <img
+              className="offer-image"
+              src="/bilder/gelateria-rabatt.jpg"
+              width="472"
+              height="334"
+              loading="lazy"
+              decoding="async"
+              alt="Eure Gastgeber und die Gelateria Altstadt bieten Gästen des Hexenhäuschens 10 Prozent Ermäßigung."
+            />
+            <div className="actions">
+              <a href="https://www.eiscafealtstadt.de/">
+                Website der Gelateria
+              </a>
+              <a href="tel:+4961037339533">06103 7339533</a>
+            </div>
+          </aside>
+          <article className="guide-group" id="fruehstueck">
+            <h3>Frühstück, Kaffee, Kuchen &amp; Eis</h3>
+            <ul className="venue-grid">
+              <li>
+                <strong>Café Cult</strong>
+                <br />
+                Fahrgasse 24a
+                <p>
+                  Frühstück, Kaffee und verschiedene asiatisch inspirierte
+                  Speisen mitten in der Altstadt.
+                </p>
+                <a href="tel:+496103807624">06103 807624</a> ·{" "}
+                <a
+                  href="https://cafe-cult-dreiech.de/"
+                  aria-label="Website von Café Cult"
+                >
+                  Website
+                </a>
+              </li>
+              <li>
+                <strong>Café Ernst</strong>
+                <br />
+                Solmische-Weiher-Straße 17
+                <p>
+                  Ideal für ein klassisches Frühstück oder um morgens Brötchen,
+                  Gebäck und Kaffee zu holen.
+                </p>
+                <a href="tel:+496103870952">06103 870952</a>
+              </li>
+              <li>
+                <strong>Bäckerei Weller</strong>
+                <br />
+                Schießbergstraße 2
+                <p>Brötchen, frische Backwaren, Snacks und Kaffee.</p>
+                <a href="tel:+49610384985">06103 84985</a>
+              </li>
+              <li>
+                <strong>Bäckerei Klein</strong>
+                <p>
+                  Brot, Kuchen und eine Sitzecke zum Frühstücken in der
+                  Dreieichenhainer Filiale.
+                </p>
+                <a href="https://baeckerei-klein-dreieich.de/">
+                  Website der Bäckerei Klein
+                </a>
+              </li>
+            </ul>
+          </article>
+          <article className="guide-group" id="altstadtlokale">
+            <h3>Restaurants, Bistros &amp; Weinlokale</h3>
+            <ul className="venue-grid">
+              <li>
+                <strong>L’Antica Sicilia</strong>
+                <br />
+                Fahrgasse 1
+                <p>
+                  Italienische und sizilianische Küche, Pizza, Pasta und
+                  mediterrane Spezialitäten.
+                </p>
+                <a href="tel:+49610363330">06103 63330</a> ·{" "}
+                <a
+                  href="https://www.lanticasicilia.de/"
+                  aria-label="Website von L’Antica Sicilia"
+                >
+                  Website
+                </a>
+              </li>
+              <li>
+                <strong>CARIOCA Café &amp; Bistro</strong>
+                <br />
+                Fahrgasse 14
+                <p>
+                  Gemütliches Café und Bistro mit brasilianischen Einflüssen,
+                  kleinen Speisen, Kaffee und Getränken. Eine schöne Alternative
+                  zur klassischen deutschen und italienischen Küche.
+                </p>
+                <a href="tel:+491622887583">0162 2887583</a>
+              </li>
+              <li>
+                <strong>CUVÉE Bistro – Café &amp; Wine</strong>
+                <br />
+                Fahrgasse 33
+                <p>
+                  Gemütliches Bistro mitten in der historischen Altstadt. Hier
+                  erwarten Euch Kaffeespezialitäten, ausgewählte Weine, kleine
+                  Gerichte und Dinner-Angebote. Auch besondere kulinarische
+                  Veranstaltungen gehören zum Konzept. Ideal für einen
+                  entspannten Nachmittag oder einen schönen Abend bei einem Glas
+                  Wein.
+                </p>
+                <a href="tel:+4961038021706">06103 8021706</a> ·{" "}
+                <a
+                  href="https://cuvee-bistro.com/"
+                  aria-label="Website von CUVÉE Bistro – Café &amp; Wine"
+                >
+                  Website
+                </a>
+              </li>
+              <li>
+                <strong>La Table – Eating and Drinking</strong>
+                <br />
+                Fahrgasse 37
+                <p>
+                  Kleines Bistro mitten in der Altstadt – gut für Kaffee,
+                  Kuchen, einen kleinen Lunch oder etwas Herzhaftes
+                  zwischendurch.
+                </p>
+                <a href="tel:+496103830002">06103 830002</a>
+              </li>
+              <li>
+                <strong>El Castillo</strong>
+                <br />
+                Fahrgasse 52
+                <p>
+                  Spanisches Restaurant mit Tapas, mediterranen Spezialitäten
+                  und Grillgerichten. Schön für einen gemütlichen Abend in der
+                  historischen Altstadt.
+                </p>
+                <a href="tel:+4961039886643">06103 9886643</a> ·{" "}
+                <a
+                  href="https://www.elcastillo-dreieich.de/"
+                  aria-label="Website von El Castillo"
+                >
+                  Website
+                </a>
+              </li>
+            </ul>
+          </article>
+          <article className="guide-group" id="mitnehmen">
+            <h3>Pizza, Sushi &amp; zum Mitnehmen</h3>
+            <ul className="venue-grid">
+              <li>
+                <strong>Pizzeria La Palma / Pizza Palma</strong>
+                <br />
+                Solmische-Weiher-Straße 27
+                <p>
+                  Italienische Pizzeria mit frisch zubereiteter Pizza, Pasta,
+                  Lasagne, Salaten und weiteren Spezialitäten. Ihr könnt vor Ort
+                  essen oder Eure Bestellung mitnehmen – ideal auch für einen
+                  gemütlichen Abend im Hexenhäuschen.
+                </p>
+                <a href="tel:+496103830969">06103 830969</a> ·{" "}
+                <a
+                  href="https://www.pizza-palma.de/"
+                  aria-label="Website von Pizzeria La Palma / Pizza Palma"
+                >
+                  Website
+                </a>
+              </li>
+              <li>
+                <strong>Sushi Kyaw</strong>
+                <br />
+                Solmische-Weiher-Straße 1
+                <p>
+                  Frisch zubereitetes Sushi, japanische Spezialitäten und
+                  moderne Sushi-Kreationen. Auch zum Abholen und Liefern.
+                </p>
+                <a href="tel:+4961034879957">06103 4879957</a> ·{" "}
+                <a
+                  href="https://sushikyaw.de/"
+                  aria-label="Website von Sushi Kyaw"
+                >
+                  Website
+                </a>
+              </li>
+              <li>
+                <strong>Delikato</strong>
+                <br />
+                Dreieichplatz 6
+                <p>
+                  Döner, Kebab, Burger und vegetarische Gerichte – unkompliziert
+                  und schnell.
+                </p>
+                <a href="tel:+4961032024298">06103 2024298</a>
+              </li>
+            </ul>
+          </article>
+          <article className="guide-group" id="auswaerts-essen">
+            <h3>Lokale in der Umgebung</h3>
+            <ul className="venue-grid">
+              <li>
+                <strong>Haynerwirtin im Naturfreundehaus Dreieichenhain</strong>
+                <br />
+                Eschenweg 14
+                <p>
+                  Gemütliches Restaurant mit regionaler Küche und Biergarten.
+                </p>
+                <a href="tel:+4961039885535">06103 9885535</a> ·{" "}
+                <a
+                  href="https://www.haynerwirtin.de/"
+                  aria-label="Website von Haynerwirtin im Naturfreundehaus Dreieichenhain"
+                >
+                  Website
+                </a>
+              </li>
+              <li>
+                <strong>Waldhaus Hotz</strong>
+                <br />
+                Koberstädter Straße 210, Langen
+                <p>
+                  Traditionelles Waldrestaurant mit gutbürgerlicher Küche,
+                  hessischen Spezialitäten und Gartenlokal. Schön mit einem
+                  Spaziergang zu verbinden.
+                </p>
+                <a href="tel:+49610323197">06103 23197</a> ·{" "}
+                <a
+                  href="https://waldhaus-hotz.com/"
+                  aria-label="Website von Waldhaus Hotz"
+                >
+                  Website
+                </a>
+              </li>
+              <li>
+                <strong>Alte Bergmühle</strong>
+                <br />
+                Geißberg 25
+                <p>
+                  Historischer Landgasthof und Vinothek in besonderem Ambiente –
+                  eine schöne Wahl für ein etwas gehobeneres Abendessen.
+                </p>
+                <a href="tel:+49610381858">06103 81858</a> ·{" "}
+                <a
+                  href="https://alte-bergmuehle.de/"
+                  aria-label="Website von Alte Bergmühle"
+                >
+                  Website
+                </a>
+              </li>
+              <li>
+                <strong>Fischerklause / Alt Sprendlingen</strong>
+                <br />
+                An der Winkelsmühle 5
+                <p>
+                  Klassische deutsche und hessische Küche in gemütlicher
+                  Gasthausatmosphäre.
+                </p>
+                <a href="tel:+4961035019319">06103 5019319</a>
+              </li>
+              <li>
+                <strong>Gaststätte Birkenwald</strong>
+                <br />
+                Im Haag 2
+                <p>
+                  Traditionelle deutsche Küche und bodenständige Gastlichkeit.
+                </p>
+                <a href="tel:+491752339400">0175 2339400</a>
+              </li>
+              <li>
+                <strong>Restaurant Merzenmühle</strong>
+                <br />
+                Koberstädter Straße 204, Langen
+                <p>
+                  Österreichisch geprägte Küche, traditionelles Gasthaus und
+                  Biergarten.
+                </p>
+                <a href="tel:+49610353533">06103 53533</a> ·{" "}
+                <a
+                  href="https://www.merzenmuehle.de/"
+                  aria-label="Website von Restaurant Merzenmühle"
+                >
+                  Website
+                </a>
+              </li>
+              <li>
+                <strong>Gutsschänke Hofgut Neuhof</strong>
+                <br />
+                Hofgut Neuhof, Dreieich-Götzenhain
+                <p>
+                  Traditionelle und saisonale Küche in historischem
+                  Hofgut-Ambiente. Besonders schön in Verbindung mit einem
+                  Spaziergang oder Ausflug ins Grüne.
+                </p>
+                <a href="tel:+49610230000">06102 30000</a> ·{" "}
+                <a
+                  href="https://gutsschaenkeneuhof.de/"
+                  aria-label="Website von Gutsschänke Hofgut Neuhof"
+                >
+                  Website
+                </a>
+              </li>
+              <li>
+                <strong>
+                  Alte Backstube &amp; Wiesenstube – Hofgut Neuhof
+                </strong>
+                <br />
+                Hofgut Neuhof, Dreieich-Götzenhain
+                <p>
+                  Eine unkompliziertere Alternative auf dem Hofgut, gut mit
+                  einem Spaziergang oder Ausflug zu verbinden.
+                </p>
+                <a href="tel:+496102300023">06102 300023</a>
+              </li>
+              <li>
+                <strong>TVD-Gaststätte</strong>
+                <br />
+                Koberstädter Straße 8
+                <p>Griechische und internationale Küche am Sportgelände.</p>
+                <a href="tel:+49610384771">06103 84771</a>
+              </li>
+            </ul>
+          </article>
+          <article className="guide-group" id="lebensmittel">
+            <h3>Lebensmittel &amp; Getränke</h3>
+            <div className="mobility-grid">
+              <div>
+                <h4>GERNEGRÜN</h4>
+                <p>
+                  Waldstraße 4, rund 150 Meter vom Haus. Der kleine
+                  Lebensmittelladen führt Obst, Gemüse, Brot, Backwaren,
+                  Getränke und Snacks.
+                </p>
+                <div className="actions">
+                  <a href="https://www.gernegruen.com/">
+                    Website von GERNEGRÜN
+                  </a>
+                  <a href="https://www.google.com/maps/search/?api=1&amp;query=GERNEGRUEN+Waldstrasse+4+63303+Dreieich">
+                    Route zum Laden
+                  </a>
+                </div>
+              </div>
+              <div>
+                <h4>Größere Einkäufe</h4>
+                <p>
+                  REWE, ALDI, Lidl, dm und Getränkemärkte findet ihr in
+                  Dreieichenhain und der näheren Umgebung.
+                </p>
+                <a href="https://maps.app.goo.gl/YaznZyBT7FtFnWCd8">
+                  Einkaufsmöglichkeiten auf der Karte
+                </a>
+              </div>
+            </div>
+            <p>
+              Wenn der Minikühlschrank zu klein ist, sprecht uns an. Nach
+              Möglichkeit bewahren wir zusätzliche Lebensmittel für euch in
+              unserem Kühlschrank auf.
+            </p>
+          </article>
+          <p>
+            Schaut für aktuelle Öffnungszeiten und Ruhetage auf der jeweiligen
+            Website nach oder ruft kurz an. Am Wochenende lohnt es sich, einen
+            Tisch zu reservieren.
+          </p>
+          <p>
+            <a href="https://www.airbnb.de/s/guidebooks?refinement_paths%5b%5d=/guidebooks/1518500&amp;s=67&amp;unique_share_id=85ff1e81-1a93-4081-9152-96a5f9a71d7c">
+              Mehr Tipps in unserem Airbnb-Reiseführer
+            </a>
+          </p>
         </section>
         <section id="hausfotos" aria-labelledby="hausfotos-titel">
           <h2 id="hausfotos-titel">Ein Rundgang in Bildern</h2>
@@ -650,471 +1139,6 @@ export default function Home() {
             </figure>
           </div>
         </section>
-        <section
-          className="tint"
-          id="grundrisse"
-          aria-labelledby="grundrisse-titel"
-        >
-          <h2 id="grundrisse-titel">Grundrisse</h2>
-          <figure className="info-poster">
-            <a href="/bilder/raumplan.jpg" aria-label="Raumplan für beide Geschosse größer öffnen">
-              <img
-                className="post-motif"
-                src="/bilder/raumplan.jpg"
-                width="1414"
-                height="2000"
-                alt="Im Erdgeschoss liegen Eingang, Flur, Wohnzimmer und Kaminzimmer. Die Treppe führt zum Flur, Schlafzimmer und Bad im Obergeschoss."
-                loading="lazy"
-                decoding="async"
-              />
-            </a>
-            <figcaption>Raumplan für Erd- und Obergeschoss</figcaption>
-          </figure>
-          <div className="archive-photos">
-            <figure>
-              <details>
-                <summary>Grundriss Erdgeschoss ansehen</summary>
-                <img
-                  className="post-motif"
-                  alt="Originalgrundriss des Hexenhäuschens, Erdgeschoss"
-                  src="/bilder/grundriss-erdgeschoss.jpg"
-                  width="1440"
-                  height="815"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </details>
-            </figure>
-            <figure>
-              <details>
-                <summary>Grundriss Obergeschoss ansehen</summary>
-                <img
-                  className="post-motif"
-                  alt="Originalgrundriss des Hexenhäuschens, Obergeschoss"
-                  src="/bilder/grundriss-obergeschoss.jpg"
-                  width="1440"
-                  height="815"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </details>
-            </figure>
-          </div>
-        </section>
-        <section
-          id="historische-fotos"
-          aria-labelledby="historische-fotos-titel"
-        >
-          <h2 id="historische-fotos-titel">Historische Aufnahmen</h2>
-          <p>
-            Schaut vor dem Hexenhäuschen einmal nach oben. Am Eckpfosten im
-            Obergeschoss entdeckt ihr die Inschrift „ANNO 1686 IF H“. Im Giebel
-            sitzt ein Feuerbock, eine verzierte Fachwerkfigur. Das Haus steht
-            als Einzeldenkmal in der historischen Altstadt. An der Fassade
-            hängt noch eine alte Holzleiter aus der Zeit, als das Haus zu
-            einem bäuerlichen Anwesen gehörte.
-          </p>
-          <p>
-            <a href="https://denkxweb.denkmalpflege-hessen.de/41804/">
-              Eintrag im hessischen Denkmalverzeichnis
-            </a>
-          </p>
-          <figure className="info-poster">
-            <a href="/bilder/balkeninschrift-1686.jpg">
-              <img
-                className="post-motif"
-                src="/bilder/balkeninschrift-1686.jpg"
-                width="1080"
-                height="1079"
-                alt="Nahaufnahme der weißen Inschrift „ANNO 1686“ auf dem dunklen Eckpfosten"
-                loading="lazy"
-                decoding="async"
-              />
-            </a>
-            <figcaption>„ANNO 1686“ am Eckpfosten</figcaption>
-          </figure>
-          <figure className="info-poster">
-            <a href="/bilder/plakat-balkeninschrift.jpg">
-              <img
-                className="post-motif"
-                src="/bilder/plakat-balkeninschrift.jpg"
-                width="1273"
-                height="1800"
-                alt="Hexenhäuschen-Plakat mit Nahaufnahme der Balkeninschrift „ANNO 1686“, Hausansichten und Grundrissen"
-                loading="lazy"
-                decoding="async"
-              />
-            </a>
-            <figcaption>Balkeninschrift von 1686 auf dem Hexenhäuschen-Plakat</figcaption>
-          </figure>
-          <div className="archive-photos">
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/historisch-nr25x.jpg"
-                width="1018"
-                height="1440"
-                alt="Schwarzweißfoto zweier Fachwerkgiebel. Rechts das Hexenhäuschen mit geschlossenen Fensterläden."
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>
-                Das Hexenhäuschen und sein ehemaliges Nachbarhaus.
-              </figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/historisch-nr21.jpg"
-                width="1018"
-                height="1440"
-                alt="Schwarzweißfoto von drei Frauen und einem Kind vor einem Fachwerkhaus. Im oberen Fenster lehnt ein Mann."
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Die Alte Bogengasse 21</figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/historisch-hexenhaeuschen.jpg"
-                width="960"
-                height="1440"
-                alt="Mehrere Personen stehen vor der Fachwerkfassade. Am Eckpfosten ist die Balkeninschrift zu erkennen."
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Vor dem Hexenhäuschen</figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/historisch-haustuer.jpg"
-                width="960"
-                height="1440"
-                alt="Eine Frau hält ein Kleinkind im Türrahmen. Vor der Tür steht ein Kinderwagen."
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Begegnung an der Haustür</figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/historisch-eingang.jpg"
-                width="960"
-                height="1440"
-                alt="Zwei Erwachsene und ein Kind stehen auf den Stufen vor einem Fachwerkeingang."
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Gruppenfoto auf der Eingangsstufe</figcaption>
-            </figure>
-          </div>
-        </section>
-        <section className="split">
-          <div>
-            <p className="eyebrow">Eure Gastgeber</p>
-            <h2>Wir sind Heike &amp; Marc.</h2>
-          </div>
-          <div>
-            <p>
-              Wir wohnen gleich nebenan und freuen uns, euch persönlich zu
-              begrüßen. Vor eurer Anreise schicken wir euch Infos zum Haus und
-              unsere persönlichen Empfehlungen für Frühstück, Restaurants,
-              Veranstaltungen, Verkehrsverbindungen und Ausflüge. Während eures
-              Aufenthalts habt ihr eure Ruhe. Wenn ihr etwas braucht oder einen
-              Tipp möchtet, sind wir schnell erreichbar.
-            </p>
-            <p>
-              Seit über sechs Jahren sind wir Airbnb-Superhosts. Marc engagiert
-              sich außerdem als Airbnb Ambassador und Community Leader für
-              Hessen.
-            </p>
-            <p>
-              Wenn ihr vorab einen Tisch reservieren oder eine Stadtführung
-              organisieren möchtet, sprecht uns gerne an. Im Haus zeigen wir
-              auch gelegentlich <a href="#kunst">kleine Kunstausstellungen</a>.
-            </p>
-          </div>
-          <div
-            className="guest-ratings"
-            id="bewertungen"
-            aria-labelledby="bewertungen-titel"
-          >
-            <h3 id="bewertungen-titel">Das sagen unsere Gäste</h3>
-            <ul>
-              <li>
-                <strong>4,9 von 5</strong> auf Airbnb. Das Hexenhäuschen ist
-                Gästefavorit und gehört laut Airbnb zu den besten 5&nbsp;% der
-                infrage kommenden Unterkünfte.{" "}
-                <a href="https://www.airbnb.de/rooms/32150605#reviews">
-                  Bewertungen auf Airbnb lesen
-                </a>
-              </li>
-              <li>
-                <strong>Seit sechs Jahren durchgehend über 9 von 10</strong> auf
-                Booking.com, nach Angaben von Heike und Marc.{" "}
-                <a href="https://www.booking.com/hotel/de/hexenhauschen-dreieichenhain.de.html#tab-reviews">
-                  Bewertungen auf Booking.com lesen
-                </a>
-              </li>
-            </ul>
-          </div>
-        </section>
-        <section id="kunst" className="tint" aria-labelledby="kunst-titel">
-          <h2 id="kunst-titel">Kunst im Hexenhäuschen</h2>
-          <p>
-            Ab und zu zeigen wir im Hexenhäuschen kleine Ausstellungen.
-            Zu sehen waren zum Beispiel Arbeiten von Sophie Klein und Antje Zahn
-            sowie Werke aus Uli Gaspers Reihe „Enclosures“. Wenn ihr wissen möchtet, was während
-            eures Aufenthalts zu sehen ist, <a href="#anreise">fragt uns gerne</a>.
-          </p>
-          <div className="archive-photos">
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/kunst-im-hexenhaeuschen.jpg"
-                width="1440"
-                height="960"
-                alt="Plakat mit dem Schriftzug „Kunst im Hexenhäuschen“ an einer Steinmauer"
-                loading="lazy"
-              />
-              <figcaption>Ausstellungsplakat</figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/jeliel-sophie-klein.jpg"
-                width="1440"
-                height="960"
-                alt="Abstraktes Bild in Türkis, Grau und Weiß vor einer Steinmauer"
-                loading="lazy"
-              />
-              <figcaption>„JELIEL“ von Sophie Klein</figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/uli-gasper-enclosures.jpg"
-                width="1440"
-                height="960"
-                alt="Längliches Fundstück in einem dunklen Holzkasten an einer Steinwand"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Aus der Reihe „Enclosures“ von Uli Gasper</figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/antje-zahn-ausstellungsansicht.jpg"
-                width="1440"
-                height="755"
-                alt="Zwei rotfarbene Arbeiten in weißen Rahmen an einer Zimmerecke"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Arbeiten von Antje Zahn im Hexenhäuschen</figcaption>
-            </figure>
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/antje-zahn-acrylminiatur.jpg"
-                width="1440"
-                height="960"
-                alt="Abstraktes Acrylbild in Rosa, Blau und Orange an einer Steinwand"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Acrylminiatur von Antje Zahn</figcaption>
-            </figure>
-          </div>
-          <div className="guide-group" aria-labelledby="fotoleinwaende-titel">
-            <h3 id="fotoleinwaende-titel">Dreieichenhain auf Leinwand</h3>
-            <p>
-              Die gezeigten Fotomotive könnt ihr als Leinwanddrucke kaufen.
-              Für Preise und verfügbare Formate{" "}
-              <a href="mailto:marc.w@sabocon.com?subject=Anfrage%20zu%20Fotoleinw%C3%A4nden">
-                fragt uns per E-Mail
-              </a>.
-            </p>
-            <div className="archive-photos">
-              <figure>
-                <img
-                  className="post-motif"
-                  src="/bilder/fotoleinwand-dreieichenhain.jpg"
-                  width="1440"
-                  height="960"
-                  alt="Drei Fotoleinwände mit Marktstand vor der Burg, blühenden Zweigen am Fachwerk und einer Altstadtgasse im Abendrot"
-                  loading="lazy"
-                />
-                <figcaption>Markt an der Burg, Frühlingsblüte und Altstadt im Abendrot</figcaption>
-              </figure>
-              <figure>
-                <img
-                  className="post-motif"
-                  src="/bilder/fotoleinwand-stadttor.jpg"
-                  width="1440"
-                  height="1080"
-                  alt="Leinwanddruck mit einem verschneiten Stadttor in der Abenddämmerung, mit sichtbarem Holzrahmen auf der Rückseite"
-                  loading="lazy"
-                />
-                <figcaption>Stadttor im Schnee</figcaption>
-              </figure>
-            </div>
-          </div>
-          <div className="guide-group" id="gutscheine" aria-labelledby="gutscheine-titel">
-            <h3 id="gutscheine-titel">Übernachtungsgutscheine</h3>
-            <p>
-              Verschenkt eine Übernachtung im Hexenhäuschen mitten in der
-              Altstadt von Dreieichenhain. Schreibt uns für Preise und Details
-              zum Gutschein.
-            </p>
-            <p>
-              <a className="button" href="mailto:marc.w@sabocon.com?subject=Anfrage%20zum%20%C3%9Cbernachtungsgutschein">
-                Gutschein per E-Mail anfragen
-              </a>
-            </p>
-            <div className="archive-photos">
-              <img
-                className="post-motif"
-                src="/bilder/gutschein-kartenstapel.jpg"
-                width="1440"
-                height="960"
-                alt="Stapel grüner Übernachtungsgutscheine mit einem Foto des Hexenhäuschens"
-                loading="lazy"
-                decoding="async"
-              />
-              <img
-                className="post-motif"
-                src="/bilder/gutschein-kartenpaar.jpg"
-                width="1440"
-                height="960"
-                alt="Zwei versetzt liegende Gutscheinkarten mit Fachwerkfassade und rotem Herz"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-          </div>
-        </section>
-        <section id="ort" className="split tint">
-          <div>
-            <p className="eyebrow">Rund ums Haus</p>
-            <h2>Dreieichenhain entdecken.</h2>
-            <img
-              className="post-motif wall-logo"
-              src="/bilder/hexenhaeuschen-metalllogo.jpg"
-              width="1080"
-              height="810"
-              alt="Metalllogo des Hexenhäuschens mit Fachwerksilhouette vor der Burgmauer"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-          <div>
-            <p>
-              Von der historischen Altstadt mit Burg Hayn bis zum Spaziergang am
-              Paddelteich findet ihr viele Ziele in der Nähe. Hier sind unsere
-              Tipps für euren Aufenthalt.
-            </p>
-            <div className="actions">
-              <a href="#essen-einkaufen">Essen &amp; einkaufen</a>
-              <a href="#ausfluege">Ausflüge &amp; Sehenswürdigkeiten</a>
-              <a href="#feste">Feste &amp; Feiern</a>
-              <a href="#ortsgalerie">Fotogalerie</a>
-            </div>
-          </div>
-          <aside className="travel-note">
-            <h3>Dreieich im Airbnb-Sommertrend</h3>
-            <p>
-              Dreieich stand für den Sommer 2026 auf Platz zwei der von Airbnb
-              ausgewerteten naturnahen Reiseziele in Deutschland, gemessen am
-              Zuwachs der Suchanfragen gegenüber dem Vorjahr.
-            </p>
-            <a href="https://news.airbnb.com/de/airbnb-analyse-diese-deutschen-reiseziele-haben-fuer-den-sommer-2026-besonders-stark-an-beliebtheit-gewonnen">
-              Airbnb-Auswertung zum Sommer 2026
-            </a>
-          </aside>
-          <figure className="aerial-photo" id="luftbild">
-            <img
-              src="/bilder/altstadt-dreieichenhain.jpg"
-              width="1403"
-              height="992"
-              loading="lazy"
-              decoding="async"
-              alt="Luftbild der grünen Dreieichenhainer Altstadt mit Burg Hayn und einem grünen Wegweiser zum Hexenhäuschen"
-            />
-            <figcaption>
-              Die grüne Markierung zeigt das Hexenhäuschen in der Alten
-              Bogengasse 25, mitten in der Altstadt von Dreieichenhain.{" "}
-              <a href="#anreise">Anreise &amp; Parken</a>
-            </figcaption>
-          </figure>
-          <figure className="aerial-photo" id="frankfurt">
-            <img
-              src="/bilder/frankfurt-und-hexenhaeuschen.jpg"
-              width="1600"
-              height="1174"
-              loading="lazy"
-              decoding="async"
-              alt="Collage mit der Frankfurter Skyline am Main und dem Fachwerkgiebel des Hexenhäuschens"
-            />
-            <figcaption>Nur rund 15 km von Frankfurt am Main entfernt.</figcaption>
-          </figure>
-        </section>
-        <section
-          className="split tint"
-          id="feste"
-          aria-labelledby="feste-titel"
-        >
-          <div>
-            <h2 id="feste-titel">Feiern in Dreieichenhain</h2>
-            <p>
-              Vom Hexenhäuschen aus erreicht ihr die Haaner Kerb, das Burgfest
-              mit Handwerkermarkt, die Burgfestspiele, „Jazz in der Burg“,
-              den Töpfermarkt und den Weihnachtsmarkt zu Fuß.
-            </p>
-            <p>
-              Ihr plant selbst eine Hochzeit, einen Geburtstag oder ein
-              Familienfest? Die Burg Hayn ist nur rund 150 Meter entfernt. Für
-              eure Feier könnt ihr dort zum Beispiel den Burgkeller mieten und
-              anschließend gleich um die Ecke im Hexenhäuschen übernachten.
-            </p>
-            <div className="actions">
-              <a href="https://www.dreieich.de/freizeit-entdecken/kunst-kultur/feste-und-maerkte/">
-                Feste und Märkte im Veranstaltungskalender
-              </a>
-              <a href="https://www.burg-mieten.de/">
-                Räume auf Burg Hayn ansehen
-              </a>
-              <a href="#buchen">Übernachtung buchen</a>
-            </div>
-          </div>
-          <div className="event-photos">
-            <img
-              className="post-motif"
-              src="/bilder/festmotiv.jpg"
-              width="1440"
-              height="1057"
-              alt="Collage mit Burgbroschüre und Hexenhäuschen. Feiern in historischem Ambiente und um die Ecke wohnen."
-              loading="lazy"
-              decoding="async"
-            />
-            <figure>
-              <img
-                className="post-motif"
-                src="/bilder/burgfestspiele-2024.jpg"
-                width="1440"
-                height="1080"
-                alt="Aufgefächerte Programmhefte der Burgfestspiele mit einem Foto des Hexenhäuschens"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>Burgfestspiele Dreieichenhain 2024</figcaption>
-            </figure>
-          </div>
-        </section>
         <TownGallery>
           <h2 id="ortsgalerie-titel">Dreieichenhain in Bildern</h2>
           <div className="town-gallery">
@@ -1619,392 +1643,214 @@ export default function Home() {
             </div>
           </details>
         </TownGallery>
-        <section id="essen-einkaufen" aria-labelledby="essen-titel">
-          <p className="eyebrow">Unsere Empfehlungen</p>
-          <h2 id="essen-titel">Essen, trinken &amp; einkaufen</h2>
+        <section
+          id="historische-fotos"
+          aria-labelledby="historische-fotos-titel"
+        >
+          <h2 id="historische-fotos-titel">Historische Aufnahmen</h2>
+          <div className="archive-photos">
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/historisch-nr25x.jpg"
+                width="1018"
+                height="1440"
+                alt="Schwarzweißfoto zweier Fachwerkgiebel. Rechts das Hexenhäuschen mit geschlossenen Fensterläden."
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                Das Hexenhäuschen und sein ehemaliges Nachbarhaus.
+              </figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/historisch-nr21.jpg"
+                width="1018"
+                height="1440"
+                alt="Schwarzweißfoto von drei Frauen und einem Kind vor einem Fachwerkhaus. Im oberen Fenster lehnt ein Mann."
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Die Alte Bogengasse 21</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/historisch-hexenhaeuschen.jpg"
+                width="960"
+                height="1440"
+                alt="Mehrere Personen stehen vor der Fachwerkfassade. Am Eckpfosten ist die Balkeninschrift zu erkennen."
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Vor dem Hexenhäuschen</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/historisch-haustuer.jpg"
+                width="960"
+                height="1440"
+                alt="Eine Frau hält ein Kleinkind im Türrahmen. Vor der Tür steht ein Kinderwagen."
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Begegnung an der Haustür</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/historisch-eingang.jpg"
+                width="960"
+                height="1440"
+                alt="Zwei Erwachsene und ein Kind stehen auf den Stufen vor einem Fachwerkeingang."
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Gruppenfoto auf der Eingangsstufe</figcaption>
+            </figure>
+          </div>
           <p>
-            Vom ersten Kaffee bis zum Abendessen erreicht ihr vieles zu Fuß. Für
-            ein kleines Frühstück im Hexenhäuschen stehen euch Geschirr, Gläser,
-            Besteck, Wasserkocher, Nespresso-Maschine und Minikühlschrank zur
-            Verfügung.
-          </p>
-          <nav aria-label="Essen und Einkaufen">
-            <a href="#fruehstueck">Frühstück &amp; Cafés</a>
-            <a href="#altstadtlokale">Restaurants</a>
-            <a href="#mitnehmen">Zum Mitnehmen</a>
-            <a href="#auswaerts-essen">In der Umgebung</a>
-            <a href="#lebensmittel">Lebensmittel</a>
-          </nav>
-          <aside className="guest-offer">
-            <h3>10 % für euch in der Gelateria Altstadt</h3>
-            <p>
-              In der Alten Bogengasse 37 bekommt ihr Eis, Kaffee, Kuchen, Torten
-              und kleine Snacks. Zeigt für den Rabatt bitte euren Hausschlüssel
-              vor.
-            </p>
-            <img
-              className="offer-image"
-              src="/bilder/gelateria-rabatt.jpg"
-              width="472"
-              height="334"
-              loading="lazy"
-              decoding="async"
-              alt="Eure Gastgeber und die Gelateria Altstadt bieten Gästen des Hexenhäuschens 10 Prozent Ermäßigung."
-            />
-            <div className="actions">
-              <a href="https://www.eiscafealtstadt.de/">
-                Website der Gelateria
-              </a>
-              <a href="tel:+4961037339533">06103 7339533</a>
-            </div>
-          </aside>
-          <article className="guide-group" id="fruehstueck">
-            <h3>Frühstück, Kaffee, Kuchen &amp; Eis</h3>
-            <ul className="venue-grid">
-              <li>
-                <strong>Café Cult</strong>
-                <br />
-                Fahrgasse 24a
-                <p>
-                  Frühstück, Kaffee und verschiedene asiatisch inspirierte
-                  Speisen mitten in der Altstadt.
-                </p>
-                <a href="tel:+496103807624">06103 807624</a> ·{" "}
-                <a
-                  href="https://cafe-cult-dreiech.de/"
-                  aria-label="Website von Café Cult"
-                >
-                  Website
-                </a>
-              </li>
-              <li>
-                <strong>Café Ernst</strong>
-                <br />
-                Solmische-Weiher-Straße 17
-                <p>
-                  Ideal für ein klassisches Frühstück oder um morgens Brötchen,
-                  Gebäck und Kaffee zu holen.
-                </p>
-                <a href="tel:+496103870952">06103 870952</a>
-              </li>
-              <li>
-                <strong>Bäckerei Weller</strong>
-                <br />
-                Schießbergstraße 2
-                <p>Brötchen, frische Backwaren, Snacks und Kaffee.</p>
-                <a href="tel:+49610384985">06103 84985</a>
-              </li>
-              <li>
-                <strong>Bäckerei Klein</strong>
-                <p>
-                  Brot, Kuchen und eine Sitzecke zum Frühstücken in der
-                  Dreieichenhainer Filiale.
-                </p>
-                <a href="https://baeckerei-klein-dreieich.de/">
-                  Website der Bäckerei Klein
-                </a>
-              </li>
-            </ul>
-          </article>
-          <article className="guide-group" id="altstadtlokale">
-            <h3>Restaurants, Bistros &amp; Weinlokale</h3>
-            <ul className="venue-grid">
-              <li>
-                <strong>L’Antica Sicilia</strong>
-                <br />
-                Fahrgasse 1
-                <p>
-                  Italienische und sizilianische Küche, Pizza, Pasta und
-                  mediterrane Spezialitäten.
-                </p>
-                <a href="tel:+49610363330">06103 63330</a> ·{" "}
-                <a
-                  href="https://www.lanticasicilia.de/"
-                  aria-label="Website von L’Antica Sicilia"
-                >
-                  Website
-                </a>
-              </li>
-              <li>
-                <strong>CARIOCA Café &amp; Bistro</strong>
-                <br />
-                Fahrgasse 14
-                <p>
-                  Gemütliches Café und Bistro mit brasilianischen Einflüssen,
-                  kleinen Speisen, Kaffee und Getränken. Eine schöne Alternative
-                  zur klassischen deutschen und italienischen Küche.
-                </p>
-                <a href="tel:+491622887583">0162 2887583</a>
-              </li>
-              <li>
-                <strong>CUVÉE Bistro – Café &amp; Wine</strong>
-                <br />
-                Fahrgasse 33
-                <p>
-                  Gemütliches Bistro mitten in der historischen Altstadt. Hier
-                  erwarten Euch Kaffeespezialitäten, ausgewählte Weine, kleine
-                  Gerichte und Dinner-Angebote. Auch besondere kulinarische
-                  Veranstaltungen gehören zum Konzept. Ideal für einen
-                  entspannten Nachmittag oder einen schönen Abend bei einem Glas
-                  Wein.
-                </p>
-                <a href="tel:+4961038021706">06103 8021706</a> ·{" "}
-                <a
-                  href="https://cuvee-bistro.com/"
-                  aria-label="Website von CUVÉE Bistro – Café &amp; Wine"
-                >
-                  Website
-                </a>
-              </li>
-              <li>
-                <strong>La Table – Eating and Drinking</strong>
-                <br />
-                Fahrgasse 37
-                <p>
-                  Kleines Bistro mitten in der Altstadt – gut für Kaffee,
-                  Kuchen, einen kleinen Lunch oder etwas Herzhaftes
-                  zwischendurch.
-                </p>
-                <a href="tel:+496103830002">06103 830002</a>
-              </li>
-              <li>
-                <strong>El Castillo</strong>
-                <br />
-                Fahrgasse 52
-                <p>
-                  Spanisches Restaurant mit Tapas, mediterranen Spezialitäten
-                  und Grillgerichten. Schön für einen gemütlichen Abend in der
-                  historischen Altstadt.
-                </p>
-                <a href="tel:+4961039886643">06103 9886643</a> ·{" "}
-                <a
-                  href="https://www.elcastillo-dreieich.de/"
-                  aria-label="Website von El Castillo"
-                >
-                  Website
-                </a>
-              </li>
-            </ul>
-          </article>
-          <article className="guide-group" id="mitnehmen">
-            <h3>Pizza, Sushi &amp; zum Mitnehmen</h3>
-            <ul className="venue-grid">
-              <li>
-                <strong>Pizzeria La Palma / Pizza Palma</strong>
-                <br />
-                Solmische-Weiher-Straße 27
-                <p>
-                  Italienische Pizzeria mit frisch zubereiteter Pizza, Pasta,
-                  Lasagne, Salaten und weiteren Spezialitäten. Ihr könnt vor Ort
-                  essen oder Eure Bestellung mitnehmen – ideal auch für einen
-                  gemütlichen Abend im Hexenhäuschen.
-                </p>
-                <a href="tel:+496103830969">06103 830969</a> ·{" "}
-                <a
-                  href="https://www.pizza-palma.de/"
-                  aria-label="Website von Pizzeria La Palma / Pizza Palma"
-                >
-                  Website
-                </a>
-              </li>
-              <li>
-                <strong>Sushi Kyaw</strong>
-                <br />
-                Solmische-Weiher-Straße 1
-                <p>
-                  Frisch zubereitetes Sushi, japanische Spezialitäten und
-                  moderne Sushi-Kreationen. Auch zum Abholen und Liefern.
-                </p>
-                <a href="tel:+4961034879957">06103 4879957</a> ·{" "}
-                <a
-                  href="https://sushikyaw.de/"
-                  aria-label="Website von Sushi Kyaw"
-                >
-                  Website
-                </a>
-              </li>
-              <li>
-                <strong>Delikato</strong>
-                <br />
-                Dreieichplatz 6
-                <p>
-                  Döner, Kebab, Burger und vegetarische Gerichte – unkompliziert
-                  und schnell.
-                </p>
-                <a href="tel:+4961032024298">06103 2024298</a>
-              </li>
-            </ul>
-          </article>
-          <article className="guide-group" id="auswaerts-essen">
-            <h3>Lokale in der Umgebung</h3>
-            <ul className="venue-grid">
-              <li>
-                <strong>Haynerwirtin im Naturfreundehaus Dreieichenhain</strong>
-                <br />
-                Eschenweg 14
-                <p>
-                  Gemütliches Restaurant mit regionaler Küche und Biergarten.
-                </p>
-                <a href="tel:+4961039885535">06103 9885535</a> ·{" "}
-                <a
-                  href="https://www.haynerwirtin.de/"
-                  aria-label="Website von Haynerwirtin im Naturfreundehaus Dreieichenhain"
-                >
-                  Website
-                </a>
-              </li>
-              <li>
-                <strong>Waldhaus Hotz</strong>
-                <br />
-                Koberstädter Straße 210, Langen
-                <p>
-                  Traditionelles Waldrestaurant mit gutbürgerlicher Küche,
-                  hessischen Spezialitäten und Gartenlokal. Schön mit einem
-                  Spaziergang zu verbinden.
-                </p>
-                <a href="tel:+49610323197">06103 23197</a> ·{" "}
-                <a
-                  href="https://waldhaus-hotz.com/"
-                  aria-label="Website von Waldhaus Hotz"
-                >
-                  Website
-                </a>
-              </li>
-              <li>
-                <strong>Alte Bergmühle</strong>
-                <br />
-                Geißberg 25
-                <p>
-                  Historischer Landgasthof und Vinothek in besonderem Ambiente –
-                  eine schöne Wahl für ein etwas gehobeneres Abendessen.
-                </p>
-                <a href="tel:+49610381858">06103 81858</a> ·{" "}
-                <a
-                  href="https://alte-bergmuehle.de/"
-                  aria-label="Website von Alte Bergmühle"
-                >
-                  Website
-                </a>
-              </li>
-              <li>
-                <strong>Fischerklause / Alt Sprendlingen</strong>
-                <br />
-                An der Winkelsmühle 5
-                <p>
-                  Klassische deutsche und hessische Küche in gemütlicher
-                  Gasthausatmosphäre.
-                </p>
-                <a href="tel:+4961035019319">06103 5019319</a>
-              </li>
-              <li>
-                <strong>Gaststätte Birkenwald</strong>
-                <br />
-                Im Haag 2
-                <p>
-                  Traditionelle deutsche Küche und bodenständige Gastlichkeit.
-                </p>
-                <a href="tel:+491752339400">0175 2339400</a>
-              </li>
-              <li>
-                <strong>Restaurant Merzenmühle</strong>
-                <br />
-                Koberstädter Straße 204, Langen
-                <p>
-                  Österreichisch geprägte Küche, traditionelles Gasthaus und
-                  Biergarten.
-                </p>
-                <a href="tel:+49610353533">06103 53533</a> ·{" "}
-                <a
-                  href="https://www.merzenmuehle.de/"
-                  aria-label="Website von Restaurant Merzenmühle"
-                >
-                  Website
-                </a>
-              </li>
-              <li>
-                <strong>Gutsschänke Hofgut Neuhof</strong>
-                <br />
-                Hofgut Neuhof, Dreieich-Götzenhain
-                <p>
-                  Traditionelle und saisonale Küche in historischem
-                  Hofgut-Ambiente. Besonders schön in Verbindung mit einem
-                  Spaziergang oder Ausflug ins Grüne.
-                </p>
-                <a href="tel:+49610230000">06102 30000</a> ·{" "}
-                <a
-                  href="https://gutsschaenkeneuhof.de/"
-                  aria-label="Website von Gutsschänke Hofgut Neuhof"
-                >
-                  Website
-                </a>
-              </li>
-              <li>
-                <strong>
-                  Alte Backstube &amp; Wiesenstube – Hofgut Neuhof
-                </strong>
-                <br />
-                Hofgut Neuhof, Dreieich-Götzenhain
-                <p>
-                  Eine unkompliziertere Alternative auf dem Hofgut, gut mit
-                  einem Spaziergang oder Ausflug zu verbinden.
-                </p>
-                <a href="tel:+496102300023">06102 300023</a>
-              </li>
-              <li>
-                <strong>TVD-Gaststätte</strong>
-                <br />
-                Koberstädter Straße 8
-                <p>Griechische und internationale Küche am Sportgelände.</p>
-                <a href="tel:+49610384771">06103 84771</a>
-              </li>
-            </ul>
-          </article>
-          <article className="guide-group" id="lebensmittel">
-            <h3>Lebensmittel &amp; Getränke</h3>
-            <div className="mobility-grid">
-              <div>
-                <h4>GERNEGRÜN</h4>
-                <p>
-                  Waldstraße 4, rund 150 Meter vom Haus. Der kleine
-                  Lebensmittelladen führt Obst, Gemüse, Brot, Backwaren,
-                  Getränke und Snacks.
-                </p>
-                <div className="actions">
-                  <a href="https://www.gernegruen.com/">
-                    Website von GERNEGRÜN
-                  </a>
-                  <a href="https://www.google.com/maps/search/?api=1&amp;query=GERNEGRUEN+Waldstrasse+4+63303+Dreieich">
-                    Route zum Laden
-                  </a>
-                </div>
-              </div>
-              <div>
-                <h4>Größere Einkäufe</h4>
-                <p>
-                  REWE, ALDI, Lidl, dm und Getränkemärkte findet ihr in
-                  Dreieichenhain und der näheren Umgebung.
-                </p>
-                <a href="https://maps.app.goo.gl/YaznZyBT7FtFnWCd8">
-                  Einkaufsmöglichkeiten auf der Karte
-                </a>
-              </div>
-            </div>
-            <p>
-              Wenn der Minikühlschrank zu klein ist, sprecht uns an. Nach
-              Möglichkeit bewahren wir zusätzliche Lebensmittel für euch in
-              unserem Kühlschrank auf.
-            </p>
-          </article>
-          <p>
-            Schaut für aktuelle Öffnungszeiten und Ruhetage auf der jeweiligen
-            Website nach oder ruft kurz an. Am Wochenende lohnt es sich, einen
-            Tisch zu reservieren.
+            Schaut vor dem Hexenhäuschen einmal nach oben. Am Eckpfosten im
+            Obergeschoss entdeckt ihr die Inschrift „ANNO 1686 IF H“. Im Giebel
+            sitzt ein Feuerbock, eine verzierte Fachwerkfigur. Das Haus steht
+            als Einzeldenkmal in der historischen Altstadt. An der Fassade
+            hängt noch eine alte Holzleiter aus der Zeit, als das Haus zu
+            einem bäuerlichen Anwesen gehörte.
           </p>
           <p>
-            <a href="https://www.airbnb.de/s/guidebooks?refinement_paths%5b%5d=/guidebooks/1518500&amp;s=67&amp;unique_share_id=85ff1e81-1a93-4081-9152-96a5f9a71d7c">
-              Mehr Tipps in unserem Airbnb-Reiseführer
+            <a href="https://denkxweb.denkmalpflege-hessen.de/41804/">
+              Eintrag im hessischen Denkmalverzeichnis
             </a>
           </p>
+          <figure className="info-poster">
+            <a href="/bilder/balkeninschrift-1686.jpg">
+              <img
+                className="post-motif"
+                src="/bilder/balkeninschrift-1686.jpg"
+                width="1080"
+                height="1079"
+                alt="Nahaufnahme der weißen Inschrift „ANNO 1686“ auf dem dunklen Eckpfosten"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <figcaption>„ANNO 1686“ am Eckpfosten</figcaption>
+          </figure>
+          <figure className="info-poster">
+            <a href="/bilder/plakat-balkeninschrift.jpg">
+              <img
+                className="post-motif"
+                src="/bilder/plakat-balkeninschrift.jpg"
+                width="1273"
+                height="1800"
+                alt="Hexenhäuschen-Plakat mit Nahaufnahme der Balkeninschrift „ANNO 1686“, Hausansichten und Grundrissen"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <figcaption>Balkeninschrift von 1686 auf dem Hexenhäuschen-Plakat</figcaption>
+          </figure>
+        </section>
+        <section className="tint" id="gutscheine" aria-labelledby="gutscheine-titel">
+          <h2 id="gutscheine-titel">Übernachtungsgutscheine</h2>
+          <p>
+            Verschenkt eine Übernachtung im Hexenhäuschen mitten in der
+            Altstadt von Dreieichenhain. Schreibt uns für Preise und Details
+            zum Gutschein.
+          </p>
+          <p>
+            <a className="button" href="mailto:marc.w@sabocon.com?subject=Anfrage%20zum%20%C3%9Cbernachtungsgutschein">
+              Gutschein per E-Mail anfragen
+            </a>
+          </p>
+          <div className="archive-photos">
+            <img
+              className="post-motif"
+              src="/bilder/gutschein-kartenstapel.jpg"
+              width="1440"
+              height="960"
+              alt="Stapel grüner Übernachtungsgutscheine mit einem Foto des Hexenhäuschens"
+              loading="lazy"
+              decoding="async"
+            />
+            <img
+              className="post-motif"
+              src="/bilder/gutschein-kartenpaar.jpg"
+              width="1440"
+              height="960"
+              alt="Zwei versetzt liegende Gutscheinkarten mit Fachwerkfassade und rotem Herz"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </section>
+        <section id="ort" className="split tint">
+          <div>
+            <p className="eyebrow">Rund ums Haus</p>
+            <h2>Dreieichenhain entdecken.</h2>
+            <img
+              className="post-motif wall-logo"
+              src="/bilder/hexenhaeuschen-metalllogo.jpg"
+              width="1080"
+              height="810"
+              alt="Metalllogo des Hexenhäuschens mit Fachwerksilhouette vor der Burgmauer"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div>
+            <p>
+              Von der historischen Altstadt mit Burg Hayn bis zum Spaziergang am
+              Paddelteich findet ihr viele Ziele in der Nähe. Hier sind unsere
+              Tipps für euren Aufenthalt.
+            </p>
+            <div className="actions">
+              <a href="#essen-einkaufen">Essen &amp; einkaufen</a>
+              <a href="#ausfluege">Ausflüge &amp; Sehenswürdigkeiten</a>
+              <a href="#feste">Feste &amp; Feiern</a>
+              <a href="#ortsgalerie">Fotogalerie</a>
+            </div>
+          </div>
+          <aside className="travel-note">
+            <h3>Dreieich im Airbnb-Sommertrend</h3>
+            <p>
+              Dreieich stand für den Sommer 2026 auf Platz zwei der von Airbnb
+              ausgewerteten naturnahen Reiseziele in Deutschland, gemessen am
+              Zuwachs der Suchanfragen gegenüber dem Vorjahr.
+            </p>
+            <a href="https://news.airbnb.com/de/airbnb-analyse-diese-deutschen-reiseziele-haben-fuer-den-sommer-2026-besonders-stark-an-beliebtheit-gewonnen">
+              Airbnb-Auswertung zum Sommer 2026
+            </a>
+          </aside>
+          <figure className="aerial-photo" id="luftbild">
+            <img
+              src="/bilder/altstadt-dreieichenhain.jpg"
+              width="1403"
+              height="992"
+              loading="lazy"
+              decoding="async"
+              alt="Luftbild der grünen Dreieichenhainer Altstadt mit Burg Hayn und einem grünen Wegweiser zum Hexenhäuschen"
+            />
+            <figcaption>
+              Die grüne Markierung zeigt das Hexenhäuschen in der Alten
+              Bogengasse 25, mitten in der Altstadt von Dreieichenhain.{" "}
+              <a href="#anreise">Anreise &amp; Parken</a>
+            </figcaption>
+          </figure>
+          <figure className="aerial-photo" id="frankfurt">
+            <img
+              src="/bilder/frankfurt-und-hexenhaeuschen.jpg"
+              width="1600"
+              height="1174"
+              loading="lazy"
+              decoding="async"
+              alt="Collage mit der Frankfurter Skyline am Main und dem Fachwerkgiebel des Hexenhäuschens"
+            />
+            <figcaption>Nur rund 15 km von Frankfurt am Main entfernt.</figcaption>
+          </figure>
         </section>
         <section
           className="tint"
@@ -2184,6 +2030,161 @@ export default function Home() {
                 />
               </figure>
             </article>
+          </div>
+        </section>
+        <section
+          className="split tint"
+          id="feste"
+          aria-labelledby="feste-titel"
+        >
+          <div>
+            <h2 id="feste-titel">Feiern in Dreieichenhain</h2>
+            <p>
+              Vom Hexenhäuschen aus erreicht ihr die Haaner Kerb, das Burgfest
+              mit Handwerkermarkt, die Burgfestspiele, „Jazz in der Burg“,
+              den Töpfermarkt und den Weihnachtsmarkt zu Fuß.
+            </p>
+            <p>
+              Ihr plant selbst eine Hochzeit, einen Geburtstag oder ein
+              Familienfest? Die Burg Hayn ist nur rund 150 Meter entfernt. Für
+              eure Feier könnt ihr dort zum Beispiel den Burgkeller mieten und
+              anschließend gleich um die Ecke im Hexenhäuschen übernachten.
+            </p>
+            <div className="actions">
+              <a href="https://www.dreieich.de/freizeit-entdecken/kunst-kultur/feste-und-maerkte/">
+                Feste und Märkte im Veranstaltungskalender
+              </a>
+              <a href="https://www.burg-mieten.de/">
+                Räume auf Burg Hayn ansehen
+              </a>
+              <a href="#buchen">Übernachtung buchen</a>
+            </div>
+          </div>
+          <div className="event-photos">
+            <img
+              className="post-motif"
+              src="/bilder/festmotiv.jpg"
+              width="1440"
+              height="1057"
+              alt="Collage mit Burgbroschüre und Hexenhäuschen. Feiern in historischem Ambiente und um die Ecke wohnen."
+              loading="lazy"
+              decoding="async"
+            />
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/burgfestspiele-2024.jpg"
+                width="1440"
+                height="1080"
+                alt="Aufgefächerte Programmhefte der Burgfestspiele mit einem Foto des Hexenhäuschens"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Burgfestspiele Dreieichenhain 2024</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section id="kunst" className="tint" aria-labelledby="kunst-titel">
+          <h2 id="kunst-titel">Kunst im Hexenhäuschen</h2>
+          <p>
+            Ab und zu zeigen wir im Hexenhäuschen kleine Ausstellungen.
+            Zu sehen waren zum Beispiel Arbeiten von Sophie Klein und Antje Zahn
+            sowie Werke aus Uli Gaspers Reihe „Enclosures“. Wenn ihr wissen möchtet, was während
+            eures Aufenthalts zu sehen ist, <a href="#anreise">fragt uns gerne</a>.
+          </p>
+          <div className="archive-photos">
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/kunst-im-hexenhaeuschen.jpg"
+                width="1440"
+                height="960"
+                alt="Plakat mit dem Schriftzug „Kunst im Hexenhäuschen“ an einer Steinmauer"
+                loading="lazy"
+              />
+              <figcaption>Ausstellungsplakat</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/jeliel-sophie-klein.jpg"
+                width="1440"
+                height="960"
+                alt="Abstraktes Bild in Türkis, Grau und Weiß vor einer Steinmauer"
+                loading="lazy"
+              />
+              <figcaption>„JELIEL“ von Sophie Klein</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/uli-gasper-enclosures.jpg"
+                width="1440"
+                height="960"
+                alt="Längliches Fundstück in einem dunklen Holzkasten an einer Steinwand"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Aus der Reihe „Enclosures“ von Uli Gasper</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/antje-zahn-ausstellungsansicht.jpg"
+                width="1440"
+                height="755"
+                alt="Zwei rotfarbene Arbeiten in weißen Rahmen an einer Zimmerecke"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Arbeiten von Antje Zahn im Hexenhäuschen</figcaption>
+            </figure>
+            <figure>
+              <img
+                className="post-motif"
+                src="/bilder/antje-zahn-acrylminiatur.jpg"
+                width="1440"
+                height="960"
+                alt="Abstraktes Acrylbild in Rosa, Blau und Orange an einer Steinwand"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>Acrylminiatur von Antje Zahn</figcaption>
+            </figure>
+          </div>
+          <div className="guide-group" aria-labelledby="fotoleinwaende-titel">
+            <h3 id="fotoleinwaende-titel">Dreieichenhain auf Leinwand</h3>
+            <p>
+              Die gezeigten Fotomotive könnt ihr als Leinwanddrucke kaufen.
+              Für Preise und verfügbare Formate{" "}
+              <a href="mailto:marc.w@sabocon.com?subject=Anfrage%20zu%20Fotoleinw%C3%A4nden">
+                fragt uns per E-Mail
+              </a>.
+            </p>
+            <div className="archive-photos">
+              <figure>
+                <img
+                  className="post-motif"
+                  src="/bilder/fotoleinwand-dreieichenhain.jpg"
+                  width="1440"
+                  height="960"
+                  alt="Drei Fotoleinwände mit Marktstand vor der Burg, blühenden Zweigen am Fachwerk und einer Altstadtgasse im Abendrot"
+                  loading="lazy"
+                />
+                <figcaption>Markt an der Burg, Frühlingsblüte und Altstadt im Abendrot</figcaption>
+              </figure>
+              <figure>
+                <img
+                  className="post-motif"
+                  src="/bilder/fotoleinwand-stadttor.jpg"
+                  width="1440"
+                  height="1080"
+                  alt="Leinwanddruck mit einem verschneiten Stadttor in der Abenddämmerung, mit sichtbarem Holzrahmen auf der Rückseite"
+                  loading="lazy"
+                />
+                <figcaption>Stadttor im Schnee</figcaption>
+              </figure>
+            </div>
           </div>
         </section>
         <section id="anreise" className="split">
