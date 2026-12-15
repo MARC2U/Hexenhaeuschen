@@ -1740,6 +1740,52 @@ export default function Home() {
             <figcaption>„ANNO 1686“ am Eckpfosten</figcaption>
           </figure>
           <figure className="info-poster">
+            <a href="/bilder/anno-1686-schriftzug.jpg">
+              <img
+                className="post-motif"
+                src="/bilder/anno-1686-schriftzug.jpg"
+                width="1080"
+                height="1440"
+                alt="Weißer Schriftzug „ANNO 1686“ mit Initialen und Zeichen auf schwarzem Grund"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <figcaption>Die Balkeninschrift „ANNO 1686“ als Schwarzweißmotiv</figcaption>
+          </figure>
+          <details className="guide-group">
+            <summary>Weiterlesen</summary>
+            <article aria-labelledby="anno-1686-titel">
+              <h3 id="anno-1686-titel">ANNO 1686 – Dreieichenhain zur Zeit des Hexenhäuschens</h3>
+              <p>
+                Wer in der Alten Bogengasse 25 nach oben schaut, entdeckt am
+                Eckpfosten des Hexenhäuschens die Jahreszahl 1686. Nach dieser
+                Inschrift datiert das hessische Denkmalverzeichnis den
+                Fachwerkbau. Dreieichenhain stand damals unter isenburgischer
+                Herrschaft. Der Dreißigjährige Krieg war seit 38 Jahren vorbei.{" "}
+                <a href="https://denkxweb.denkmalpflege-hessen.de/41804/">Hessisches Denkmalverzeichnis</a>,{" "}
+                <a href="https://www.degruyterbrill.com/de/document/doi/10.1515/9783111465111-032/html">Ortsgeschichte Dreieichenhains</a>
+              </p>
+              <p>
+                In den deutschen Ländern des Heiligen Römischen Reichs war die
+                Glaubensfrage weiterhin politisch brisant. 1685 hob der
+                französische König Ludwig XIV. den Schutz für die französischen
+                Protestanten auf. Noch im selben Jahr bot ihnen der
+                brandenburgische Kurfürst Friedrich Wilhelm mit dem Edikt von
+                Potsdam Zuflucht an.{" "}
+                <a href="https://www.potsdam.de/de/das-edikt-von-potsdam-von-1685">Landeshauptstadt Potsdam</a>
+              </p>
+              <p>
+                Auch in der Nachbarschaft hinterließ diese Flucht ihre Spuren.
+                1699, nur 13 Jahre nach der Jahreszahl am Hexenhäuschen,
+                gründeten französische Glaubensflüchtlinge das nahe Neu-Isenburg.
+                Graf Johann Philipp von Isenburg-Offenbach stellte ihnen dafür
+                Land zur Verfügung.{" "}
+                <a href="https://www.neu-isenburg.de/leben_und_wohnen/stadt_und_geschichte/geschichte/">Stadt Neu-Isenburg</a>
+              </p>
+            </article>
+          </details>
+          <figure className="info-poster">
             <a href="/bilder/plakat-balkeninschrift.jpg">
               <img
                 className="post-motif"
